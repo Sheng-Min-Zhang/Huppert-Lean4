@@ -1,0 +1,1818 @@
+{
+  "audit": "ALL_LOCAL_AXIOMS_PASS: 2023 declarations, 1635 theorem constants; only propext, Classical.choice, Quot.sound. Literature parameters remain explicit in theorem types.",
+  "compiler": "Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "entrypoint": "Huppert/Manuscript.lean",
+  "files": {
+    "Audit.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert"
+      ],
+      "sha256": "36a682a2f2d0b01fc4370d41604c4fcd5f5ddcac830d023f6690039717ca66f8"
+    },
+    "Huppert.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineBlocks",
+        "Huppert.AffineDichotomy",
+        "Huppert.AffineDichotomyFixed",
+        "Huppert.AffineEquivariance",
+        "Huppert.AffineGroup",
+        "Huppert.AffineOrbitAlternative",
+        "Huppert.AffineSelectedTarget",
+        "Huppert.AffineSemidirect",
+        "Huppert.AffineSemidirectNormalGeneration",
+        "Huppert.AffineSum",
+        "Huppert.Arithmetic",
+        "Huppert.Bipartite",
+        "Huppert.BlockColorRepresentatives",
+        "Huppert.BlockCoordinates",
+        "Huppert.BlockModelTransport",
+        "Huppert.BlockOrbitLabels",
+        "Huppert.BlockRefinement",
+        "Huppert.BlockStabilizer",
+        "Huppert.BlockSylow",
+        "Huppert.BlockSylowNontrivial",
+        "Huppert.BlockTransitions",
+        "Huppert.CenterFrattini",
+        "Huppert.CentralBlockColorVector",
+        "Huppert.CentralOrbitSeparation",
+        "Huppert.CentralPrimeOrbit",
+        "Huppert.CentralSylow",
+        "Huppert.CentralThreeRepresentatives",
+        "Huppert.CliffordInput",
+        "Huppert.ClosedMainTheorems",
+        "Huppert.ColorVectorSylowExclusion",
+        "Huppert.Coloring",
+        "Huppert.CommutingProductSupport",
+        "Huppert.ComplementReduction",
+        "Huppert.ConjugationRepresentation",
+        "Huppert.CoprimeActionAdjacency",
+        "Huppert.CoprimeActionCommutator",
+        "Huppert.CoprimeActionDegreeOne",
+        "Huppert.CoprimeActionNontrivial",
+        "Huppert.CoprimeActionNormalizer",
+        "Huppert.CoprimeActionPrimeIndex",
+        "Huppert.CoprimeActionSylow",
+        "Huppert.CoprimeActionUniqueNeighbor",
+        "Huppert.CosetCounting",
+        "Huppert.CosetIntersection",
+        "Huppert.CosetLemma",
+        "Huppert.CosetPowers",
+        "Huppert.CosetStrict",
+        "Huppert.DerivedPrimes",
+        "Huppert.DerivedStrict",
+        "Huppert.DistributionMap",
+        "Huppert.Divisibility",
+        "Huppert.Example43Class",
+        "Huppert.Example43Coset",
+        "Huppert.Example43Field",
+        "Huppert.Example43Minimal",
+        "Huppert.Example43Normal",
+        "Huppert.Example43Projection",
+        "Huppert.ExampleF8",
+        "Huppert.FiniteCover",
+        "Huppert.FiniteFieldCoordinates",
+        "Huppert.FiniteFieldGaloisCoordinates",
+        "Huppert.FiniteFieldMultiplier",
+        "Huppert.FiniteFieldResidueMultiplier",
+        "Huppert.FiniteProbability",
+        "Huppert.GroupDefinitions",
+        "Huppert.HallImageLift",
+        "Huppert.HallSylowAbelian",
+        "Huppert.InvariantSylowActions",
+        "Huppert.InvariantSylowAmbient",
+        "Huppert.InvariantSylowContaining",
+        "Huppert.LeastPrime",
+        "Huppert.LinearBlockCases",
+        "Huppert.LinearHallPrimes",
+        "Huppert.LinearInput",
+        "Huppert.LinearLiteratureEndpoint",
+        "Huppert.LinearSocleFactor",
+        "Huppert.LiuYangExceptionalCenters",
+        "Huppert.LiuYangExceptionalTwo",
+        "Huppert.LiuYangFullSupport",
+        "Huppert.LiuYangInput",
+        "Huppert.MainTheoremsFromLinear",
+        "Huppert.Manuscript",
+        "Huppert.MassTransfer",
+        "Huppert.MinimalBlockSystem",
+        "Huppert.MinimalCenter",
+        "Huppert.MinimalCentralElements",
+        "Huppert.MinimalDecomposition",
+        "Huppert.MinimalFixedPoints",
+        "Huppert.MinimalLemma",
+        "Huppert.MinimalLinearFixedPoints",
+        "Huppert.MinimalNormal",
+        "Huppert.MinimalNormalIrreducible",
+        "Huppert.MinimalNormalPrime",
+        "Huppert.MinimalNormalRepresentation",
+        "Huppert.MinimalPrimeAvoidance",
+        "Huppert.MinimalQuotient",
+        "Huppert.MinimalStructure",
+        "Huppert.Mixing",
+        "Huppert.MultiplierExtension",
+        "Huppert.Nonabelian",
+        "Huppert.NonsemilinearBlock",
+        "Huppert.NonsemilinearLinear",
+        "Huppert.NormalGenerationLift",
+        "Huppert.NormalHallComplement",
+        "Huppert.NormalHallSplit",
+        "Huppert.NormalPSubgroup",
+        "Huppert.NormalSylow",
+        "Huppert.NormalizerAction",
+        "Huppert.NormalizerPrimeGraph",
+        "Huppert.NormalizerUniform",
+        "Huppert.NormalizerWeightBounds",
+        "Huppert.OrbitColorRepresentatives",
+        "Huppert.OrbitInvariantLabels",
+        "Huppert.OrbitLabelTransport",
+        "Huppert.PartitionBoundary",
+        "Huppert.PartitionBoundaryCoset",
+        "Huppert.PartitionBoundaryPrimes",
+        "Huppert.PartitionFromLinear",
+        "Huppert.PartitionFromSemidirect",
+        "Huppert.PartitionPrimes",
+        "Huppert.PartitionPrimesCover",
+        "Huppert.PrimeExponentModule",
+        "Huppert.PrimeFactor",
+        "Huppert.PrimeModuli",
+        "Huppert.PrimeNormalGeneration",
+        "Huppert.PrimeOrderBlocks",
+        "Huppert.PrimeSelection",
+        "Huppert.PrimitiveBlocks",
+        "Huppert.ProbabilityBridge",
+        "Huppert.ProductFrobenius",
+        "Huppert.ProductFrobeniusComplements",
+        "Huppert.ProductFrobeniusConjugacy",
+        "Huppert.ProductFrobeniusCyclic",
+        "Huppert.ProductFrobeniusDerived",
+        "Huppert.ProductFrobeniusHall",
+        "Huppert.ProductFrobeniusNormalClosure",
+        "Huppert.ProductFrobeniusTheorem",
+        "Huppert.ProductFrobeniusTranslations",
+        "Huppert.ProductHallGenerator",
+        "Huppert.ProductPartitionCoset",
+        "Huppert.ProductSurjectivity",
+        "Huppert.QuaternionSymbolicHom",
+        "Huppert.QuotientBridge",
+        "Huppert.QuotientCentralTranslate",
+        "Huppert.QuotientDegreeOne",
+        "Huppert.QuotientEqualityExclusion",
+        "Huppert.QuotientPrimeKernel",
+        "Huppert.RepresentationBlocks",
+        "Huppert.RepresentationImage",
+        "Huppert.SecondBoundFromPartition",
+        "Huppert.SecondBoundFromSemidirect",
+        "Huppert.SemidirectPartitionCentralizer",
+        "Huppert.SemidirectPartitionLift",
+        "Huppert.SemilinearAction",
+        "Huppert.SemilinearActionModel",
+        "Huppert.SemilinearActionResidue",
+        "Huppert.SemilinearActualColor",
+        "Huppert.SemilinearAffineExtension",
+        "Huppert.SemilinearBlockCoordinates",
+        "Huppert.SemilinearBlockPullback",
+        "Huppert.SemilinearBlockSylow",
+        "Huppert.SemilinearBlockTransitions",
+        "Huppert.SemilinearCRTAssembly",
+        "Huppert.SemilinearColorKernel",
+        "Huppert.SemilinearColorMultipliers",
+        "Huppert.SemilinearFixedPoint",
+        "Huppert.SemilinearImageMultiplier",
+        "Huppert.SemilinearLinear",
+        "Huppert.SemilinearLinearVerification",
+        "Huppert.SemilinearModelTransport",
+        "Huppert.SemilinearModulusFamily",
+        "Huppert.SemilinearOddAffine",
+        "Huppert.SemilinearOddMultiplier",
+        "Huppert.SemilinearOddTarget",
+        "Huppert.SemilinearOptionalTwo",
+        "Huppert.SemilinearOrbitResidues",
+        "Huppert.SemilinearPrimePowerAffine",
+        "Huppert.SemilinearRelevantPrimes",
+        "Huppert.SemilinearResidueColoring",
+        "Huppert.SemilinearScalar",
+        "Huppert.SemilinearScalarBlock",
+        "Huppert.SemilinearScalarKernel",
+        "Huppert.SemilinearSelectedPrimeSeparation",
+        "Huppert.SemilinearSelectedPrimes",
+        "Huppert.SemilinearSimultaneousChoice",
+        "Huppert.SemilinearTransportedResidues",
+        "Huppert.SemilinearTwoAction",
+        "Huppert.SemilinearTwoArithmetic",
+        "Huppert.SemilinearTwoBlock",
+        "Huppert.SemilinearTwoGalois",
+        "Huppert.SimultaneousResidues",
+        "Huppert.SocleComplement",
+        "Huppert.SocleDirectProduct",
+        "Huppert.SocleFactorDetection",
+        "Huppert.SocleFactorEquivariance",
+        "Huppert.SocleFactorSupport",
+        "Huppert.SocleFactorTransport",
+        "Huppert.SocleFactors",
+        "Huppert.SocleFitting",
+        "Huppert.SocleLinearAssembly",
+        "Huppert.SolvableSocle",
+        "Huppert.SylowCentralizerCount",
+        "Huppert.SylowCriterion",
+        "Huppert.SylowMovementTransport",
+        "Huppert.Uniform",
+        "Huppert.Weighted",
+        "Huppert.WeightedFromPartition"
+      ],
+      "sha256": "779f628bdf6ea5bc0889bf55d6e5e901aae0f6d48c10e206e0cc6622b3c2300c"
+    },
+    "Huppert/AffineBlocks.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineEquivariance",
+        "Huppert.AffineGroup",
+        "Huppert.BlockCoordinates",
+        "Huppert.BlockTransitions"
+      ],
+      "sha256": "4773c53794ecadd247acb48e5009e19f6ab8016d12ddaed26bd2a1cb81e8dd8d"
+    },
+    "Huppert/AffineDichotomy.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineGroup"
+      ],
+      "sha256": "55f63e1f11ae2c17bdc449b7df6cb236285d14f694a71df70efc477a0ae95075"
+    },
+    "Huppert/AffineDichotomyFixed.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineDichotomy"
+      ],
+      "sha256": "8aa5c43f7f5d54abd42153a4a0dd025a566a884c949820750c1123d526096795"
+    },
+    "Huppert/AffineEquivariance.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineSum"
+      ],
+      "sha256": "228b91ea3b2b20c6aa8769706fe50b1aef572197068ccbee5f81dcd63109a230"
+    },
+    "Huppert/AffineGroup.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "3cb25f6f7c579058a46a48b3635d6d6d676e3f248adce2e6e8a8358bef41dd89"
+    },
+    "Huppert/AffineOrbitAlternative.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineDichotomyFixed",
+        "Huppert.AffineEquivariance",
+        "Huppert.AffineSemidirect",
+        "Huppert.LinearHallPrimes",
+        "Huppert.ProductFrobenius"
+      ],
+      "sha256": "0e4de8a251d113ced4a1dd3870db1391dae6f13ac850d3e292dc50c32299fabf"
+    },
+    "Huppert/AffineSelectedTarget.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineOrbitAlternative",
+        "Huppert.LinearInput"
+      ],
+      "sha256": "c69676a119a60e25fb90d6218badb27808a4292e8aabb7012545ed4044373bb2"
+    },
+    "Huppert/AffineSemidirect.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineDichotomy"
+      ],
+      "sha256": "d4813aa3508e5e28477e93dd83bc3d1216477439cf98146ad0f76bc20f949c77"
+    },
+    "Huppert/AffineSemidirectNormalGeneration.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineSemidirect",
+        "Huppert.PrimeNormalGeneration"
+      ],
+      "sha256": "2dfab24c4b156f773c4fea1ff3cdea73cf4d8ba4a36b8c4e994cc5122efd4dce"
+    },
+    "Huppert/AffineSum.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "145651f09f908fa7f0c62999b4e813e4ec5d42575aa5c5d775881d23a5c848b3"
+    },
+    "Huppert/Arithmetic.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "b18d046bdfc09543aafdabdc94b5ed035c928c62c0dba2ec3d9af3b1accc09e1"
+    },
+    "Huppert/Bipartite.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Weighted"
+      ],
+      "sha256": "5f9e87b34137a68d7438ec747d56ac858c20c8e59bdcb7e6f73bfaff7f3c9b7e"
+    },
+    "Huppert/BlockColorRepresentatives.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockCoordinates",
+        "Huppert.OrbitColorRepresentatives"
+      ],
+      "sha256": "ce5e1fa54a0e18c9029d35a54147e506f9cc96d73dbd56923cc00b39367455bb"
+    },
+    "Huppert/BlockCoordinates.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "42bc8cb3fa6cae4a6e2995101bfb58a72284bcb07a5ef24603a8b4bee30bd798"
+    },
+    "Huppert/BlockModelTransport.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearModelTransport"
+      ],
+      "sha256": "04ece944f4e0d1c4fdcdb31e2b9011f7a9af33c0d7ba0824a998969b082f0676"
+    },
+    "Huppert/BlockOrbitLabels.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockCoordinates",
+        "Huppert.OrbitInvariantLabels"
+      ],
+      "sha256": "3cf34096ea85465dac3a53a816b4a5d714701ed94078edbfa13ed0dc1b010610"
+    },
+    "Huppert/BlockRefinement.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockStabilizer",
+        "Huppert.MinimalBlockSystem"
+      ],
+      "sha256": "6f9ba78b4b5e061f31a34cdcd2eb9125ad13b9e0c7290bea15cbdfee6ac7e119"
+    },
+    "Huppert/BlockStabilizer.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.RepresentationBlocks"
+      ],
+      "sha256": "aaf69252a50bb626dd5b24362c10a0b89e8678c862069b0eed1fbc6c9810f031"
+    },
+    "Huppert/BlockSylow.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockStabilizer",
+        "Huppert.NormalSylow"
+      ],
+      "sha256": "e55649d3bea1f0c703440aee33c50d63a95352e60024cf6813210c6e33c44f98"
+    },
+    "Huppert/BlockSylowNontrivial.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockSylow"
+      ],
+      "sha256": "f9f4efc4e394dab805c909c032fc888ea25745c900dc41b8f5b49feb38b6f3f5"
+    },
+    "Huppert/BlockTransitions.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineSum",
+        "Huppert.MultiplierExtension"
+      ],
+      "sha256": "e082be875bca927170ab482c41414296b3a9f6d0cade17c04b67e59bd814bec0"
+    },
+    "Huppert/CenterFrattini.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "42739c61dc155d6c1c23e14d91f8544bba859c2314073c873b44e78e0aade48a"
+    },
+    "Huppert/CentralBlockColorVector.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralThreeRepresentatives"
+      ],
+      "sha256": "645b1ea2e41ec8c17e0dd6f3a7bd8a4675a9e850dc4d792679878e5ed0258325"
+    },
+    "Huppert/CentralOrbitSeparation.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CommutingProductSupport",
+        "Huppert.RepresentationBlocks"
+      ],
+      "sha256": "a891e21c8482cba5d1553dfab9ac0446a511aa654ee1a6c96d666e8fa812c8ab"
+    },
+    "Huppert/CentralPrimeOrbit.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralOrbitSeparation",
+        "Huppert.LiuYangFullSupport"
+      ],
+      "sha256": "a351567877e4b73d27e9f64ae3af37846f423ab450924343409e492d30f1ba09"
+    },
+    "Huppert/CentralSylow.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.FiniteCover",
+        "Huppert.SylowCentralizerCount",
+        "Huppert.SylowCriterion"
+      ],
+      "sha256": "8dac1de01a439387c85915b8f33984a7b091377da7e7fd8b77f08538c4c5440f"
+    },
+    "Huppert/CentralThreeRepresentatives.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockColorRepresentatives",
+        "Huppert.CentralOrbitSeparation"
+      ],
+      "sha256": "6f69a9e883ad2f777b8566db46bc631bba34f2df4ee4df42693bc5f14e701232"
+    },
+    "Huppert/CliffordInput.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LiuYangInput",
+        "Huppert.PrimitiveBlocks"
+      ],
+      "sha256": "50d4e245b7acf1d91617bd1ada47d11431f4943e2d5874ce1688f3951098b24e"
+    },
+    "Huppert/ClosedMainTheorems.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LinearLiteratureEndpoint",
+        "Huppert.SemilinearLinear"
+      ],
+      "sha256": "c8c79a95c4f896ebff01d18141aad36e91bdf87c535c7c50aaa7c85a206f4683"
+    },
+    "Huppert/ColorVectorSylowExclusion.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockColorRepresentatives",
+        "Huppert.Coloring",
+        "Huppert.SylowCriterion"
+      ],
+      "sha256": "c0a322328e730c804709d8a2740878d05bf7885817caa8c232e542b36c50935a"
+    },
+    "Huppert/Coloring.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.DerivedPrimes"
+      ],
+      "sha256": "c54723271bb273aca45e49e6547f4dc3d8debdd4e29c96830572e79ee2515f81"
+    },
+    "Huppert/CommutingProductSupport.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetPowers"
+      ],
+      "sha256": "505dfefc9d339ae31e8afcf1b6d9ab00089a4b2fc4e3c247abf9aec68d366311"
+    },
+    "Huppert/ComplementReduction.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "e40055a23021d154761d191a7a7309c3538f2564aa2c21cba159761ef7e61f28"
+    },
+    "Huppert/ConjugationRepresentation.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimeExponentModule"
+      ],
+      "sha256": "3b299de89901b2d7ea2a546275d9d3fecbc6bc3e39f95d9dc41ff62b0d1318ed"
+    },
+    "Huppert/CoprimeActionAdjacency.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralSylow",
+        "Huppert.CoprimeActionNormalizer",
+        "Huppert.CoprimeActionSylow",
+        "Huppert.NormalHallSplit"
+      ],
+      "sha256": "1e4c5151b425a3d421a0d139545c5e95264849da5b2b49a0237583c847d5171c"
+    },
+    "Huppert/CoprimeActionCommutator.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CoprimeActionAdjacency"
+      ],
+      "sha256": "67d3e9c858f277fb3e055d262bee0c68923975e59bc5eab7ad288e35ce2baf37"
+    },
+    "Huppert/CoprimeActionDegreeOne.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CoprimeActionCommutator",
+        "Huppert.CoprimeActionPrimeIndex"
+      ],
+      "sha256": "523348d11b824e549171fb5c3fb97157382fb94ad7eddd108a2180a2e33bd933"
+    },
+    "Huppert/CoprimeActionNontrivial.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CoprimeActionCommutator"
+      ],
+      "sha256": "27690601cd98d0ceaf2466506ddf090d49eede28e05e2daa1512c0d54070e505"
+    },
+    "Huppert/CoprimeActionNormalizer.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma",
+        "Huppert.DerivedPrimes",
+        "Huppert.NormalizerAction"
+      ],
+      "sha256": "0c085c303f076023700e1ff6771d62b1b3ea0e702676bd78f293852f478d07f8"
+    },
+    "Huppert/CoprimeActionPrimeIndex.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.InvariantSylowAmbient"
+      ],
+      "sha256": "59e5623bfe024a6f29f831e82414f62bc494d263e668f5942937c33ed61e2c9d"
+    },
+    "Huppert/CoprimeActionSylow.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.NormalSylow",
+        "Huppert.SylowCentralizerCount"
+      ],
+      "sha256": "0e2e5ea301753be59b1a1719b127d685139898db1cdb34a03a4ed500d383aac1"
+    },
+    "Huppert/CoprimeActionUniqueNeighbor.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CoprimeActionDegreeOne",
+        "Huppert.CoprimeActionNontrivial"
+      ],
+      "sha256": "9df59992976995ca61cfbdb7a6e4df1103f465c54b9bda381beef8b58dcd7dab"
+    },
+    "Huppert/CosetCounting.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetIntersection",
+        "Huppert.FiniteCover",
+        "Huppert.NormalSylow",
+        "Huppert.SylowCentralizerCount"
+      ],
+      "sha256": "7076db94820b6991b556835bb55655a44b3b81e84da132b4d4a680cff9c0f15b"
+    },
+    "Huppert/CosetIntersection.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "d01ae7763c9108b3f5ce70346cff72f7773355e157939ba17f320f7b7b72c69d"
+    },
+    "Huppert/CosetLemma.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetStrict"
+      ],
+      "sha256": "3b3489972516147d9f1b38b1507f0f4a9c54d4672405885bfbf4a35afc7a2019"
+    },
+    "Huppert/CosetPowers.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Divisibility"
+      ],
+      "sha256": "97c9a9305953acf89ac92aac02e05a4ae40d5434997683efa2bb69beff69ff02"
+    },
+    "Huppert/CosetStrict.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetCounting",
+        "Huppert.CosetPowers",
+        "Huppert.NormalizerAction"
+      ],
+      "sha256": "045442986d740b27b72747a8db04e92e0af1b54b9a4c67f9f3f9feaaf469e458"
+    },
+    "Huppert/DerivedPrimes.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SylowCentralizerCount"
+      ],
+      "sha256": "6bf09fc2670b7836dff134a4fd9a57381031c3b9d6e01902049a991c54e375f4"
+    },
+    "Huppert/DerivedStrict.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma",
+        "Huppert.DerivedPrimes"
+      ],
+      "sha256": "150c645e3e24c442c6078742290c425523e657d100a4bcadd336ac5db5a23eba"
+    },
+    "Huppert/DistributionMap.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Weighted"
+      ],
+      "sha256": "ab36f8b9bdacbdd2cc71e696c7e1403641342654f1e53e17ad282b9dbc921c9e"
+    },
+    "Huppert/Divisibility.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.GroupDefinitions"
+      ],
+      "sha256": "8bcf07386399ded3e15a76c328545356ba6239a308c2aefbebd6988c06133e4a"
+    },
+    "Huppert/Example43Class.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CommutingProductSupport",
+        "Huppert.SemidirectPartitionCentralizer"
+      ],
+      "sha256": "bb567da4e65651e998eae0a3bec656d359a7cdbd1da5400f5d6b465f79621f9d"
+    },
+    "Huppert/Example43Coset.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Example43Field"
+      ],
+      "sha256": "913f1ddac5262d7d6a11f236b450008adb93f48b284282512041f3924a05c84d"
+    },
+    "Huppert/Example43Field.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Example43Class",
+        "Huppert.SemilinearAction"
+      ],
+      "sha256": "20b70378ce72d9e0391c99522e926751ddb911cc752bd2ef08745df7d85e9ec6"
+    },
+    "Huppert/Example43Minimal.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralSylow",
+        "Huppert.Example43Coset",
+        "Huppert.Example43Normal",
+        "Huppert.MinimalQuotient"
+      ],
+      "sha256": "3b7e1edbcb90068e6ef0b669dd629502a698aca86177c4611fc3f40a7c0745f2"
+    },
+    "Huppert/Example43Normal.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Example43Field",
+        "Huppert.Example43Projection"
+      ],
+      "sha256": "1736224e36932f4b756c143cbbf463627566c5c7c11189fb73216d613f0789bf"
+    },
+    "Huppert/Example43Projection.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "0e4abebc158759647b8721044119f650eac3468cf645157c433ab5b451ff12df"
+    },
+    "Huppert/ExampleF8.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.GroupDefinitions",
+        "Huppert.SemilinearAction"
+      ],
+      "sha256": "9c83393df892d988b4f1fd043d2fb14aa1e457e9dd80270f023c2021237196dc"
+    },
+    "Huppert/FiniteCover.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Uniform"
+      ],
+      "sha256": "40c6ecb32003db65e317f08aafd20efcdf1823bf474211a862112fd1054f503f"
+    },
+    "Huppert/FiniteFieldCoordinates.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "62662a840b6520e217f41ddc788a392c8087e5e17d58c9928caa16bba9730c65"
+    },
+    "Huppert/FiniteFieldGaloisCoordinates.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.FiniteFieldCoordinates"
+      ],
+      "sha256": "113368e81601a722d3a15bb74f3502d6d61a5718228209d14bbba3888c113ee1"
+    },
+    "Huppert/FiniteFieldMultiplier.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "5608a4d4d69555a9b9d66a06928050f3ae68b9a4f70b7175a590628e96ec8a5b"
+    },
+    "Huppert/FiniteFieldResidueMultiplier.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.FiniteFieldMultiplier",
+        "Huppert.PrimeModuli"
+      ],
+      "sha256": "b9249afff08e0d073700eef6e918dbb96949eef0a7f351f5570f8b24673321b5"
+    },
+    "Huppert/FiniteProbability.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "f640e1d0ee9e854c4f63fa2051fcea441a171342ecf6ccf9f6a892ccf97068bf"
+    },
+    "Huppert/GroupDefinitions.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "e41fc0cb52d7bef23a1dd49670287d8958d109888f8e638bb471ac46849e4ea0"
+    },
+    "Huppert/HallImageLift.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.NormalHallComplement",
+        "Huppert.ProductFrobeniusHall"
+      ],
+      "sha256": "eebc4f08d2c1cc14c7d28c46de1bce5590e805f0c64f27a757b9a3dcb1385624"
+    },
+    "Huppert/HallSylowAbelian.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockSylowNontrivial",
+        "Huppert.PartitionPrimes",
+        "Huppert.RepresentationImage"
+      ],
+      "sha256": "9e6f7cfe532012d04ab6bf0e51e3830c22fce2b9fe3440b5409401272e6d06b8"
+    },
+    "Huppert/InvariantSylowActions.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CoprimeActionSylow"
+      ],
+      "sha256": "3ee765c06c18ce24a1c2ec64e4a4ee75a4902645e2b58ec7546d4226b4d06f19"
+    },
+    "Huppert/InvariantSylowAmbient.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.InvariantSylowContaining"
+      ],
+      "sha256": "fc248f8ae8013972bacc468085308b0cde249e5e1244e9ee7c43bfd3362d102c"
+    },
+    "Huppert/InvariantSylowContaining.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.InvariantSylowActions"
+      ],
+      "sha256": "9b8c95340b69f33f28ee45c6f225faca34b58e65c38ecdc3a5619d8f0f2ab13a"
+    },
+    "Huppert/LeastPrime.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralSylow"
+      ],
+      "sha256": "2f2f27c9d2563a1c12153e997b36b3b123d6aae44cf929299892eb121040426f"
+    },
+    "Huppert/LinearBlockCases.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LinearInput",
+        "Huppert.NonsemilinearLinear"
+      ],
+      "sha256": "4c0815bda823732ee0c95ed34ac4eddf9d5a8105c2087b90e13a0b4eb1965b90"
+    },
+    "Huppert/LinearHallPrimes.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.NormalHallSplit",
+        "Huppert.RepresentationBlocks"
+      ],
+      "sha256": "41a6b7788f94210abf8199c275482a81d8d49347d99328101930081aef6c3fa9"
+    },
+    "Huppert/LinearInput.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LiuYangFullSupport",
+        "Huppert.ProductFrobeniusDerived"
+      ],
+      "sha256": "73efd51ba7a5178449709de25753d09409d8bc474afab6e54c9c1d411c9919de"
+    },
+    "Huppert/LinearLiteratureEndpoint.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LinearBlockCases",
+        "Huppert.MainTheoremsFromLinear"
+      ],
+      "sha256": "4bbf717640a5ffa1db96d721b586113f70a1486d9bcaee7cc0eeac56132c9a09"
+    },
+    "Huppert/LinearSocleFactor.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LinearInput",
+        "Huppert.MinimalLinearFixedPoints",
+        "Huppert.MinimalNormalIrreducible",
+        "Huppert.SocleFactorTransport"
+      ],
+      "sha256": "cc4bc9b89c5cc2becdbb392fdf86f904ce79f334c87e3440f8c4b3cf966859b8"
+    },
+    "Huppert/LiuYangExceptionalCenters.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LiuYangInput"
+      ],
+      "sha256": "1003776d7d8f9774c6dd78e9770509f633837417b1098b1d638d83d9f376a566"
+    },
+    "Huppert/LiuYangExceptionalTwo.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LiuYangExceptionalCenters",
+        "Huppert.QuaternionSymbolicHom"
+      ],
+      "sha256": "5b820c57aa33ce6f4c6ce40f767fa29039be858bdcd224f06bce6f47f3efb2f0"
+    },
+    "Huppert/LiuYangFullSupport.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CliffordInput",
+        "Huppert.LiuYangExceptionalTwo",
+        "Huppert.SylowCriterion"
+      ],
+      "sha256": "dac76a48afda8bb302af9913db585af96fcb1525b14be163194221d858c4a712"
+    },
+    "Huppert/LiuYangInput.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearActionModel"
+      ],
+      "sha256": "d4d188032dc4790aedb13eb6d6d1195071c9683296196b9d310322353eb86496"
+    },
+    "Huppert/MainTheoremsFromLinear.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Nonabelian",
+        "Huppert.PartitionFromLinear",
+        "Huppert.SecondBoundFromPartition"
+      ],
+      "sha256": "def63a809c0750943a9aa2db4e95380c602a916e73f82fc0475c4069cbe8c688"
+    },
+    "Huppert/Manuscript.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineBlocks",
+        "Huppert.ClosedMainTheorems",
+        "Huppert.NormalizerWeightBounds",
+        "Huppert.ProductFrobeniusTheorem"
+      ],
+      "sha256": "054a0b9d2594175ed74c089fc61606e284d3a6a7969ab2e6b75eecee8440d075"
+    },
+    "Huppert/MassTransfer.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Weighted"
+      ],
+      "sha256": "31e75e440022cf5ca1a110b9531ee6255e4bffb03759174ade0a62ed1c30d3f1"
+    },
+    "Huppert/MinimalBlockSystem.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.RepresentationBlocks"
+      ],
+      "sha256": "4539915055b879b33ad2f1a9257dc3b383ad0095cdc2fcafd284199142efb7c5"
+    },
+    "Huppert/MinimalCenter.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CenterFrattini",
+        "Huppert.MinimalStructure"
+      ],
+      "sha256": "0548cf156a2e302f53068cf6b70c5d0160d6d9850cebb5680dd1b9c67800d9ce"
+    },
+    "Huppert/MinimalCentralElements.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalPrimeAvoidance",
+        "Huppert.SocleComplement"
+      ],
+      "sha256": "230b913a15f258e8c77794d6ec262203ddcfb6ba70dea8c8cce29cf2afac09cb"
+    },
+    "Huppert/MinimalDecomposition.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalFixedPoints",
+        "Huppert.SocleDirectProduct",
+        "Huppert.SocleFitting"
+      ],
+      "sha256": "9a87694af857e9afa594b1d1bf1c2855c8050e501cb6d61cfba2f4a56b5f39de"
+    },
+    "Huppert/MinimalFixedPoints.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ConjugationRepresentation",
+        "Huppert.MinimalCentralElements"
+      ],
+      "sha256": "97dcd1d1a36cf69214bd665d00c29ab80a3e1b978ae1fceb63b4d3b9b1162883"
+    },
+    "Huppert/MinimalLemma.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalDecomposition",
+        "Huppert.MinimalLinearFixedPoints",
+        "Huppert.MinimalNormalIrreducible",
+        "Huppert.NormalHallComplement"
+      ],
+      "sha256": "8d836d3bbff94469f4c60471196da873d77c658cea8ac3af317de62c8ab428e8"
+    },
+    "Huppert/MinimalLinearFixedPoints.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalFixedPoints"
+      ],
+      "sha256": "4962ed4c13f871f7d253119dbbe6c1f5d2f20804f95882f41a09a87cd3f3f411"
+    },
+    "Huppert/MinimalNormal.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "358fdde906f6e12aad57749dd6b7dbf229599cbb002ccbe6c4f5cfb4af621133"
+    },
+    "Huppert/MinimalNormalIrreducible.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalNormalRepresentation"
+      ],
+      "sha256": "3237f6830cb7bc23517f9fdd670548f44d2dfef85d8707aa852b66077cfc51c3"
+    },
+    "Huppert/MinimalNormalPrime.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalNormal",
+        "Huppert.PrimeExponentModule"
+      ],
+      "sha256": "b77d73ae89376aac8d82b2598a5ea1e1f67bf624cf30ffb3c5b532ca547132c5"
+    },
+    "Huppert/MinimalNormalRepresentation.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ConjugationRepresentation",
+        "Huppert.MinimalNormalPrime"
+      ],
+      "sha256": "f7f22f8260ad5a80f0311bdcb2aee6d4e1c81e35a1589a85e0fc97f79cc37327"
+    },
+    "Huppert/MinimalPrimeAvoidance.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalCenter",
+        "Huppert.MinimalNormalPrime",
+        "Huppert.SolvableSocle"
+      ],
+      "sha256": "886469feb19277d111ced52b60baf32fe1e258b3e35775f6f21233a8269b9fa4"
+    },
+    "Huppert/MinimalQuotient.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Divisibility",
+        "Huppert.QuotientBridge"
+      ],
+      "sha256": "94ea376c732610dad8245d24c0d96a2d7ac4e33ef664538f418564c0620ed8fd"
+    },
+    "Huppert/MinimalStructure.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralSylow",
+        "Huppert.MinimalQuotient",
+        "Huppert.NormalPSubgroup"
+      ],
+      "sha256": "8fd2395ab6a83933543349fc64b225eb61f26a681afabcf366f0079c45d82b09"
+    },
+    "Huppert/Mixing.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Weighted"
+      ],
+      "sha256": "c7d6cee869b72f309e3e3b5887d25dc309ded2da30c835f5f9e010fb42ca5fe8"
+    },
+    "Huppert/MultiplierExtension.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "da89a59518e32595fcfb649d23c6f270fa4b61f9b9a71a99190d62908a2ed02e"
+    },
+    "Huppert/Nonabelian.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma"
+      ],
+      "sha256": "04d9c5a955c9bbcec742a786d48d92c50cefabc8e503eef931c46e9627862305"
+    },
+    "Huppert/NonsemilinearBlock.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.HallSylowAbelian",
+        "Huppert.LiuYangFullSupport"
+      ],
+      "sha256": "4fb52ba2ebf2dff318f8478aae0029aff117d18f56efb9041ab1117f8c88a487"
+    },
+    "Huppert/NonsemilinearLinear.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockModelTransport",
+        "Huppert.CentralBlockColorVector",
+        "Huppert.CentralPrimeOrbit",
+        "Huppert.ColorVectorSylowExclusion",
+        "Huppert.LinearHallPrimes",
+        "Huppert.NonsemilinearBlock",
+        "Huppert.SemilinearBlockCoordinates",
+        "Huppert.SylowMovementTransport"
+      ],
+      "sha256": "52f622fba750f1ca91e4954aef16c56305699d8395383748d4e1125e0e32ca7d"
+    },
+    "Huppert/NormalGenerationLift.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "a5b8789071e3e010999a5ac7de2b51e4f790ef412b2e0b1a54596305c36955f9"
+    },
+    "Huppert/NormalHallComplement.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma",
+        "Huppert.SylowCriterion"
+      ],
+      "sha256": "62cfde666c3d33c0a0d0b251c22032b8465e9f77becbf73d333dd73c8a3beb54"
+    },
+    "Huppert/NormalHallSplit.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.NormalHallComplement",
+        "Huppert.NormalSylow"
+      ],
+      "sha256": "5aef0d8a681fb4847bf96edfd250ded8331813dce7f532dde7e9f1dc71caf36a"
+    },
+    "Huppert/NormalPSubgroup.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma"
+      ],
+      "sha256": "edcc5a7929e6ba43c3087b816e4a951d3303a8aa82b01cef2754e74e466dab1c"
+    },
+    "Huppert/NormalSylow.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SylowCriterion"
+      ],
+      "sha256": "0f1ac10e4715e7bcc4502fae4f8f02d81388e1d4de2b71bfeec8fe8fa87f8ce3"
+    },
+    "Huppert/NormalizerAction.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.NormalSylow"
+      ],
+      "sha256": "5d3b2ff770b3ec5bd8191df810c1f03bb49a524bdacc625e62bf49c5360155ba"
+    },
+    "Huppert/NormalizerPrimeGraph.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Bipartite",
+        "Huppert.NormalizerWeightBounds",
+        "Huppert.QuotientDegreeOne"
+      ],
+      "sha256": "3cd2d8f8b3293d9d510bdb245eaac7a8904beedc848678339cc293c7eb697809"
+    },
+    "Huppert/NormalizerUniform.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralSylow",
+        "Huppert.DerivedStrict"
+      ],
+      "sha256": "91b7c0c5e9758bbce1469efc8b11f5207c966f2619625cc3f16e6d9f703bd64f"
+    },
+    "Huppert/NormalizerWeightBounds.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.NormalizerUniform"
+      ],
+      "sha256": "13c59e9fb1708b043d7c470d7b14823fb806176b35baca9b0a4c342d2b92632c"
+    },
+    "Huppert/OrbitColorRepresentatives.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.OrbitInvariantLabels"
+      ],
+      "sha256": "0c4e9cb560be8d39a94c8f0d7fb284ac2f347a662636645df96abf3645dfb1d5"
+    },
+    "Huppert/OrbitInvariantLabels.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.OrbitLabelTransport"
+      ],
+      "sha256": "eda2e5a1a99cbbc936a0f0238f14c2723987385cdfb190712dc762cd65449280"
+    },
+    "Huppert/OrbitLabelTransport.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "e07696a79557dacb8a8c73c5b7cb23edbe80d5df20b79dbfe04fcbfa192d3f7c"
+    },
+    "Huppert/PartitionBoundary.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Arithmetic",
+        "Huppert.PartitionBoundaryCoset",
+        "Huppert.PartitionBoundaryPrimes"
+      ],
+      "sha256": "b3fda5e84dd1d394e50d156da0f89b8433f85b2f7465c1eedd41b1ac4d1e2903"
+    },
+    "Huppert/PartitionBoundaryCoset.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.DerivedStrict",
+        "Huppert.WeightedFromPartition"
+      ],
+      "sha256": "75ce000c1f378038295379c42f2092a0aabf62658653ac82e8b632adb0a6c0e3"
+    },
+    "Huppert/PartitionBoundaryPrimes.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.DerivedStrict",
+        "Huppert.MinimalLemma",
+        "Huppert.Nonabelian"
+      ],
+      "sha256": "ef1fc1eb3decbccaddfb80c292edcff4b9079d392ad452767730f0c47cd46c8d"
+    },
+    "Huppert/PartitionFromLinear.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalLemma",
+        "Huppert.PartitionFromSemidirect",
+        "Huppert.SocleLinearAssembly"
+      ],
+      "sha256": "c628c4e4e6e71fa3c12bcf0053e45298254a8cb833c70eb67ce335188585ead3"
+    },
+    "Huppert/PartitionFromSemidirect.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PartitionPrimesCover",
+        "Huppert.ProductPartitionCoset",
+        "Huppert.SemidirectPartitionLift",
+        "Huppert.WeightedFromPartition"
+      ],
+      "sha256": "8e29ce8a6995ccacfad5c13e7439cf01b824ad288926b56490d2010acba8377a"
+    },
+    "Huppert/PartitionPrimes.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.DerivedPrimes",
+        "Huppert.NormalGenerationLift",
+        "Huppert.NormalSylow",
+        "Huppert.QuotientBridge"
+      ],
+      "sha256": "353af2088a2b01fc35b3b96dde7130aff80a13ccb3daa7defe68200c66e170a1"
+    },
+    "Huppert/PartitionPrimesCover.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma",
+        "Huppert.PartitionPrimes"
+      ],
+      "sha256": "8301f6e6597ec727d4c78352cbdd21cff12436fee4949019a37eb936f42f28a3"
+    },
+    "Huppert/PrimeExponentModule.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "add396e59b014dfeb915fa32d57edbf839422d6c2dc6d45c606144ea0efaa0a2"
+    },
+    "Huppert/PrimeFactor.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "43aa0e231bc9030bc1cda41f0164fdc0eb51e6f753b7de8cd888e05990e5b2a8"
+    },
+    "Huppert/PrimeModuli.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimeSelection"
+      ],
+      "sha256": "f750d03f96352739c678ac2e4da0e6ed6b3ba44aca65e56ef2dcdfadf6dc377c"
+    },
+    "Huppert/PrimeNormalGeneration.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ProductSurjectivity"
+      ],
+      "sha256": "82808ea4406afb9ae6e4a961a98481a82c0027f1b8ce19bff807965a6148b2f2"
+    },
+    "Huppert/PrimeOrderBlocks.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimitiveBlocks"
+      ],
+      "sha256": "95c0c4f25a5aad91c670696056b3b2fef1f9cd0b1f8ab607a837013a66022272"
+    },
+    "Huppert/PrimeSelection.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimeFactor"
+      ],
+      "sha256": "6eadc455596ce923b899990a6697464ab0fa9ee3af8fe0f559a18f650f79273e"
+    },
+    "Huppert/PrimitiveBlocks.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockRefinement"
+      ],
+      "sha256": "3672f0ba838002ddc95bd9a9dfa0555c68cd1daa98b6d82900425388ee55dd3c"
+    },
+    "Huppert/ProbabilityBridge.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Arithmetic",
+        "Huppert.GroupDefinitions",
+        "Huppert.Mixing"
+      ],
+      "sha256": "170971588eb1d67c707866781332b1c30871780e498fb0ac0161855264fb4df2"
+    },
+    "Huppert/ProductFrobenius.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineSemidirectNormalGeneration",
+        "Huppert.ProductSurjectivity"
+      ],
+      "sha256": "0ab3768df5ded81ac8a8ba589a9a7565e422d59599372305d98e99f78b50ded6"
+    },
+    "Huppert/ProductFrobeniusComplements.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ProductFrobeniusTranslations"
+      ],
+      "sha256": "cc92245f8b48a37a4e796bec79a6fcd52059fa14eae5e72ed78a16ddac157360"
+    },
+    "Huppert/ProductFrobeniusConjugacy.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Divisibility",
+        "Huppert.ProductFrobeniusNormalClosure"
+      ],
+      "sha256": "0dac3bea001c6b9eaeadd4bb78ab2b024424ddffa53cfd71eb419a66c77e63d3"
+    },
+    "Huppert/ProductFrobeniusCyclic.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ProductFrobeniusComplements"
+      ],
+      "sha256": "b8236e4aa4a4cf46bd80cea71d91edf1b8d0d5d13f50654d8debf1780ba6bfb5"
+    },
+    "Huppert/ProductFrobeniusDerived.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ProductFrobeniusConjugacy",
+        "Huppert.QuotientBridge"
+      ],
+      "sha256": "aee19836bbabf315d5000037023d5c492c4b656e73899800896c6999da5e3a35"
+    },
+    "Huppert/ProductFrobeniusHall.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ProductFrobeniusConjugacy"
+      ],
+      "sha256": "8b1426d53156abc315092f13c71829211f513309db0f0684d136e423cb612863"
+    },
+    "Huppert/ProductFrobeniusNormalClosure.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimeNormalGeneration",
+        "Huppert.ProductFrobeniusCyclic"
+      ],
+      "sha256": "90a899940b942985ba0ffd3cafa6f3ca17d358f13336d972962ab8c66dd90be6"
+    },
+    "Huppert/ProductFrobeniusTheorem.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ProductFrobeniusHall"
+      ],
+      "sha256": "0a4b5bb9ed96d25dac27f39960ce11dc22d3831e218096176ca420c3ccb2cb76"
+    },
+    "Huppert/ProductFrobeniusTranslations.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.GroupDefinitions",
+        "Huppert.ProductFrobenius"
+      ],
+      "sha256": "fd9c08a3023d3ac860fcfe9d3c643c84cd079459a25c1a168382545e44fa2507"
+    },
+    "Huppert/ProductHallGenerator.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.HallImageLift"
+      ],
+      "sha256": "0c60d11ef1417580f82da316f5c435349115092e611fec4d7d5a5a2a132d65f8"
+    },
+    "Huppert/ProductPartitionCoset.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetCounting",
+        "Huppert.CosetPowers",
+        "Huppert.LeastPrime",
+        "Huppert.ProductFrobeniusDerived"
+      ],
+      "sha256": "d75d289f3181308b7af6ec4eab29d3087882745598bc998ca05f769aaa9a3480"
+    },
+    "Huppert/ProductSurjectivity.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "218c8d9157558198df1e08a9478a4a513d327863df5361cb43a3daeb569e4e0c"
+    },
+    "Huppert/QuaternionSymbolicHom.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "289cddc8e02b92794d5c18c51185533e0fce0e34cd290a881457a0063dba5823"
+    },
+    "Huppert/QuotientBridge.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma",
+        "Huppert.Divisibility"
+      ],
+      "sha256": "c37cd28185da9d842bc9e2224f3e350ac7a45cb48039e9c2c06b81a44ac61d70"
+    },
+    "Huppert/QuotientCentralTranslate.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Divisibility",
+        "Huppert.SylowCriterion"
+      ],
+      "sha256": "37cab05d25aba748ef5f6476cd6c62576063ed70ca3e66b58ecd7dd3437769d2"
+    },
+    "Huppert/QuotientDegreeOne.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CoprimeActionUniqueNeighbor",
+        "Huppert.QuotientEqualityExclusion"
+      ],
+      "sha256": "b9c367ffe75894c0bbc4ccd6b09ccfebe87bd136205798c2e852efe8e0aaafed"
+    },
+    "Huppert/QuotientEqualityExclusion.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.DerivedStrict",
+        "Huppert.QuotientCentralTranslate",
+        "Huppert.QuotientPrimeKernel"
+      ],
+      "sha256": "c821657808af7e848f03cdbbcf94324ef6627bd50ed181df592c31ee8aabe7ce"
+    },
+    "Huppert/QuotientPrimeKernel.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.QuotientBridge"
+      ],
+      "sha256": "91e305332974a1cca0962b2b4385acf57ba887ca2b6fc11e3f553ae191bf0b54"
+    },
+    "Huppert/RepresentationBlocks.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockCoordinates"
+      ],
+      "sha256": "080b87d2a8866f65bbc6b633c0c62dadc1461b6dc9187197ff4aeafaae241cf1"
+    },
+    "Huppert/RepresentationImage.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimeOrderBlocks"
+      ],
+      "sha256": "45586fe04fa966c5d0cc62ea53af8c75486cd28db539f023b20e6ebaa1cd7bf6"
+    },
+    "Huppert/SecondBoundFromPartition.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.NormalizerPrimeGraph",
+        "Huppert.PartitionBoundary"
+      ],
+      "sha256": "4cb09b6415126efb142cfab9f9283c94075d68b9a4d0ba07ead3de98a8ed014d"
+    },
+    "Huppert/SecondBoundFromSemidirect.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PartitionFromSemidirect",
+        "Huppert.SecondBoundFromPartition"
+      ],
+      "sha256": "44afcc11ac0ded8342949be09d13cc1a481116a646f557778f2ef5414af8ef96"
+    },
+    "Huppert/SemidirectPartitionCentralizer.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Divisibility"
+      ],
+      "sha256": "6301a2d63d7688d471903c6cc23cfc1821aa174ae0dcdb07239bd09d3668d3f9"
+    },
+    "Huppert/SemidirectPartitionLift.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CommutingProductSupport",
+        "Huppert.MinimalLemma",
+        "Huppert.ProductHallGenerator",
+        "Huppert.SemidirectPartitionCentralizer"
+      ],
+      "sha256": "f3ba6f11314aa2bbaa1dd4d90d935f878df6489a671ffb28e3dd4cf20c308444"
+    },
+    "Huppert/SemilinearAction.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "91d4e1b371454b5a6ee139bc263506542d61790f596bbc7fffbf6e94e8723192"
+    },
+    "Huppert/SemilinearActionModel.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.FiniteFieldGaloisCoordinates",
+        "Huppert.SemilinearAction",
+        "Huppert.SemilinearScalar"
+      ],
+      "sha256": "9ad9bf5d27f660a2d21b4987f59080d4bacb772747233aaaa09822a8d9c5fdd7"
+    },
+    "Huppert/SemilinearActionResidue.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineDichotomy",
+        "Huppert.AffineSum",
+        "Huppert.FiniteFieldMultiplier",
+        "Huppert.SemilinearActionModel"
+      ],
+      "sha256": "32e185a19da674351e6e1266490fb19841b2a44c08492eb29ed0ba43f2c8fab1"
+    },
+    "Huppert/SemilinearActualColor.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimeOrderBlocks",
+        "Huppert.SemilinearColorKernel",
+        "Huppert.SemilinearOrbitResidues"
+      ],
+      "sha256": "3470e01c948c9199e1f9f0ff07f8b61c01bcf209ad726cf2179a3f339d50e127"
+    },
+    "Huppert/SemilinearAffineExtension.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineOrbitAlternative",
+        "Huppert.SemilinearBlockCoordinates"
+      ],
+      "sha256": "ac77f73e5ad2cc1a8cf7fe2e7e179e9eba417d3ea44a44a0bbd9eb00da8d051d"
+    },
+    "Huppert/SemilinearBlockCoordinates.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineBlocks",
+        "Huppert.BlockStabilizer",
+        "Huppert.SemilinearActionResidue"
+      ],
+      "sha256": "62b1aa00d6274abf965e7e5aac8033a47c0672665f19c6905b3cf7be4f777608"
+    },
+    "Huppert/SemilinearBlockPullback.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearBlockTransitions"
+      ],
+      "sha256": "bb582dca6d297648aa72a2aca1ee6039ea99b79f65ba2e77567c1532fb7070a2"
+    },
+    "Huppert/SemilinearBlockSylow.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockSylowNontrivial",
+        "Huppert.RepresentationImage",
+        "Huppert.SemilinearScalarKernel"
+      ],
+      "sha256": "8b583f538ad1a7a5027eb5a09eeea8847ed1e74be534d83eb3f7c2078b9a8e2a"
+    },
+    "Huppert/SemilinearBlockTransitions.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockModelTransport",
+        "Huppert.SemilinearBlockCoordinates",
+        "Huppert.SemilinearSimultaneousChoice"
+      ],
+      "sha256": "0b69c0bca85fbe69f9912f135826f208943db553f6ead0c5c3b260489bef5afa"
+    },
+    "Huppert/SemilinearCRTAssembly.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearModulusFamily",
+        "Huppert.SemilinearOrbitResidues"
+      ],
+      "sha256": "64739c8d269c0158aa7f54890ee526a20c50623e146a80d986faa97ad79ff040"
+    },
+    "Huppert/SemilinearColorKernel.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearColorMultipliers",
+        "Huppert.SemilinearPrimePowerAffine"
+      ],
+      "sha256": "162992d004299bdd31e406bed0382981fb4ba3ac2baadbcfb2f560ed3ed01eee"
+    },
+    "Huppert/SemilinearColorMultipliers.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearActionResidue"
+      ],
+      "sha256": "da13416920911ee4c0e64a202cc66bc2a204528ebded6e36cbff654ebd219233"
+    },
+    "Huppert/SemilinearFixedPoint.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "08d512492eda86e976fcca11306d82b405bbd4c6f85478873fd13ca01e373ffd"
+    },
+    "Huppert/SemilinearImageMultiplier.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockSylowNontrivial",
+        "Huppert.SemilinearModelTransport",
+        "Huppert.SemilinearOddMultiplier"
+      ],
+      "sha256": "d0ec8b2578c721c53406ed7461f11e3940a7593b4d801825519386487df2b37d"
+    },
+    "Huppert/SemilinearLinear.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearCRTAssembly",
+        "Huppert.SemilinearLinearVerification",
+        "Huppert.SemilinearOddTarget",
+        "Huppert.SemilinearOptionalTwo",
+        "Huppert.SemilinearResidueColoring",
+        "Huppert.SemilinearSelectedPrimeSeparation"
+      ],
+      "sha256": "b2541eba10f3e0332a94b35c30e8b0cbd15f7444eff32da43ca310bbd4ce01b2"
+    },
+    "Huppert/SemilinearLinearVerification.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralPrimeOrbit",
+        "Huppert.LinearInput",
+        "Huppert.SemilinearBlockCoordinates",
+        "Huppert.SemilinearRelevantPrimes",
+        "Huppert.SylowMovementTransport"
+      ],
+      "sha256": "efb1fbe7613b64b920999b17373def9c53f2123e215d07414e2ac877f71a6b0c"
+    },
+    "Huppert/SemilinearModelTransport.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LiuYangInput",
+        "Huppert.RepresentationImage"
+      ],
+      "sha256": "95f67136ee3414ed69b5aec3ed46a633e3905ce3dba2626b2dabe4a02a165c56"
+    },
+    "Huppert/SemilinearModulusFamily.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearOddMultiplier",
+        "Huppert.SimultaneousResidues"
+      ],
+      "sha256": "1720f0593b36ccd12120fc8523ececc982d3e82d7e24ac30edd18ad078acf516"
+    },
+    "Huppert/SemilinearOddAffine.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearAffineExtension",
+        "Huppert.SemilinearBlockSylow",
+        "Huppert.SemilinearImageMultiplier"
+      ],
+      "sha256": "92a1752e4f81bb1ad478abc556fdffa94abbdfc81fa8a5f7e12e53dd325a72b0"
+    },
+    "Huppert/SemilinearOddMultiplier.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.PrimeModuli",
+        "Huppert.SemilinearActionResidue",
+        "Huppert.SemilinearScalarKernel"
+      ],
+      "sha256": "d443e102e3fd4f065f830ad0b99b1c49e3044ee9c619bbddf2070f5d566ab4f0"
+    },
+    "Huppert/SemilinearOddTarget.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineSelectedTarget",
+        "Huppert.SemilinearOddAffine"
+      ],
+      "sha256": "03d5bbcffc33c7456e9e672bbc9d2986ff4236811c75d1657b33c9acf9ca56e2"
+    },
+    "Huppert/SemilinearOptionalTwo.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearRelevantPrimes",
+        "Huppert.SemilinearTwoBlock"
+      ],
+      "sha256": "e39d5fb33e3a20a701bcc1555c58ac3203879f136e13db847f05dd9e9f8039fe"
+    },
+    "Huppert/SemilinearOrbitResidues.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearTransportedResidues"
+      ],
+      "sha256": "a1fcb7e41f400b43be7674a471320d6aa9c0d16741cf155e91e398afa2c99064"
+    },
+    "Huppert/SemilinearPrimePowerAffine.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.AffineSemidirect"
+      ],
+      "sha256": "c96a8b272b69c4d963061bfed47f66d30a29ed13ed7a1ac8dbeb8754e2cd500d"
+    },
+    "Huppert/SemilinearRelevantPrimes.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearScalarBlock"
+      ],
+      "sha256": "299dbf7f4085a4fd0a75c7a14a0c531fd5c302a01f3924e16eb951134347e9d5"
+    },
+    "Huppert/SemilinearResidueColoring.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.Coloring",
+        "Huppert.SemilinearActualColor"
+      ],
+      "sha256": "7505958dd66829eb7a6330127b4b6ea65265e12642400b6167e76e9a54c8476e"
+    },
+    "Huppert/SemilinearScalar.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearFixedPoint"
+      ],
+      "sha256": "d5c126b26be12831a9b515711131c5bdb43ecc122fbe7339ce76c0e153b86698"
+    },
+    "Huppert/SemilinearScalarBlock.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearTwoBlock"
+      ],
+      "sha256": "2242ae792a8786fb67c9f72af63c3948ce04b0485a6ceecdc1040ba48713e266"
+    },
+    "Huppert/SemilinearScalarKernel.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.FiniteFieldMultiplier",
+        "Huppert.SemilinearActionModel"
+      ],
+      "sha256": "dd2261e2e6bb643cb2e758aeca1a1c3434b66875f64c296aaed41b6262a91bc3"
+    },
+    "Huppert/SemilinearSelectedPrimeSeparation.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearColorMultipliers",
+        "Huppert.SemilinearImageMultiplier",
+        "Huppert.SemilinearSelectedPrimes"
+      ],
+      "sha256": "f8c7fa693cbcd433f93f82ffcd4709d51aed4668eb686787f067d749adf03e6d"
+    },
+    "Huppert/SemilinearSelectedPrimes.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearModulusFamily",
+        "Huppert.SemilinearRelevantPrimes"
+      ],
+      "sha256": "e9ead36ee004f82b71cee0e5b35204636e97a63b2f8b60ad5b1b76e6bd29e220"
+    },
+    "Huppert/SemilinearSimultaneousChoice.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.BlockOrbitLabels",
+        "Huppert.SemilinearActionModel",
+        "Huppert.SimultaneousResidues"
+      ],
+      "sha256": "24b0038f6865bb643475a8f61de412d6b60660a66962e56edc061b7bd23ae71b"
+    },
+    "Huppert/SemilinearTransportedResidues.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearBlockPullback"
+      ],
+      "sha256": "5941adbb04f55b66e848ef0caec5df0d2e6d98029ca7587ff6510485d85a5a60"
+    },
+    "Huppert/SemilinearTwoAction.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearActionResidue",
+        "Huppert.SemilinearPrimePowerAffine",
+        "Huppert.SemilinearTwoArithmetic",
+        "Huppert.SemilinearTwoGalois"
+      ],
+      "sha256": "d862b28577d79c6a7332bc547fbd8f2f6ac62662f2daebc98498597eb574084f"
+    },
+    "Huppert/SemilinearTwoArithmetic.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "c83c05c943346554ccfaaabb7083f9384585eb94b74849f1f898c3c540307f6e"
+    },
+    "Huppert/SemilinearTwoBlock.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SemilinearBlockSylow",
+        "Huppert.SemilinearTwoAction"
+      ],
+      "sha256": "288f0b8bd479a4bbb58d4a49e948b4add5b368aa98999d459ff980206d55ba59"
+    },
+    "Huppert/SemilinearTwoGalois.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.FiniteFieldMultiplier"
+      ],
+      "sha256": "59eb721ddf26a59494157ef7a2e6ebb830283b6aa86f742756da4170b4935e7e"
+    },
+    "Huppert/SimultaneousResidues.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "d4f5024f82205d590b33863d24bdaae48507f6c3297acd2d85eeeb6d0dc4400e"
+    },
+    "Huppert/SocleComplement.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ComplementReduction",
+        "Huppert.NormalizerAction",
+        "Huppert.SolvableSocle"
+      ],
+      "sha256": "e11de562d3631e13c4a6516399e455cbb7fe8adc93292a44e553237c018b9e05"
+    },
+    "Huppert/SocleDirectProduct.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SocleFactors"
+      ],
+      "sha256": "ce3b01d2e672e2d1ef1a2d6221bf1bbb2291a4c90e5cdb1a18ca97173b0aaca6"
+    },
+    "Huppert/SocleFactorDetection.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SocleComplement",
+        "Huppert.SocleFactorEquivariance"
+      ],
+      "sha256": "d5fd415030489258321a7d044ec1a7742a579518820d6927ced3792e919659fc"
+    },
+    "Huppert/SocleFactorEquivariance.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ComplementReduction",
+        "Huppert.SemidirectPartitionCentralizer",
+        "Huppert.SocleDirectProduct"
+      ],
+      "sha256": "66882804a88941d9fcc75868cfd63912b68502ae16c89148361f28d2caa3964b"
+    },
+    "Huppert/SocleFactorSupport.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma",
+        "Huppert.SocleFactorEquivariance"
+      ],
+      "sha256": "d75b40404bc1ab4530807676bb536146713db2178a309e1665a2ab6805306094"
+    },
+    "Huppert/SocleFactorTransport.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.ConjugationRepresentation",
+        "Huppert.SocleFactorEquivariance"
+      ],
+      "sha256": "c80a59dab1235f64d664df40bb05f62178f59addfa67de26203ab5b3834ac882"
+    },
+    "Huppert/SocleFactors.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SolvableSocle"
+      ],
+      "sha256": "f08e96bfc11f28083ea51d5eecb2f291c3c2d3ea6ff17d0e49d10ddc4eef52c7"
+    },
+    "Huppert/SocleFitting.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.SocleComplement"
+      ],
+      "sha256": "66d7806d36d473e02e878231dfb2636cfbe83cc2d421b510bf2d21f4d80314bf"
+    },
+    "Huppert/SocleLinearAssembly.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.LinearSocleFactor",
+        "Huppert.SocleFactorDetection",
+        "Huppert.SocleFactorSupport"
+      ],
+      "sha256": "1c8366175c2441210fb8fa0dd729b36347683c97c49e2df138204618a0717da0"
+    },
+    "Huppert/SolvableSocle.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MinimalNormal"
+      ],
+      "sha256": "364bd4631b9a063f8010db4e03af9744842fb41b43470971879ba948fe558753"
+    },
+    "Huppert/SylowCentralizerCount.lean": {
+      "exit": 0,
+      "imports": [],
+      "sha256": "706601ec8aa30f4e6b5e9f571be8886342e7cb7a062ada65797d4e031e48e99e"
+    },
+    "Huppert/SylowCriterion.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.GroupDefinitions"
+      ],
+      "sha256": "48253b7709c0eaf853e613df39c838f265528e38271b2e608e5139d5537f97a2"
+    },
+    "Huppert/SylowMovementTransport.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CentralThreeRepresentatives"
+      ],
+      "sha256": "df1f7d1252950e67250b44581ada7592e6ff7dff9ae324d033d5c8e0d9ed51bb"
+    },
+    "Huppert/Uniform.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.MassTransfer",
+        "Huppert.Mixing"
+      ],
+      "sha256": "f43f9cd3844b40c4a97fcbfcc938ce9652458b634c1ba6553f6bae947fcf32f1"
+    },
+    "Huppert/Weighted.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.FiniteProbability"
+      ],
+      "sha256": "ef095ebdc4e311d1175a1110035f8e9af8a18565f300a5cf8c48850a84d8981f"
+    },
+    "Huppert/WeightedFromPartition.lean": {
+      "exit": 0,
+      "imports": [
+        "Huppert.CosetLemma",
+        "Huppert.DerivedPrimes",
+        "Huppert.DistributionMap",
+        "Huppert.LeastPrime",
+        "Huppert.ProbabilityBridge"
+      ],
+      "sha256": "8941d1a18ee943a754c23544d1c9ba16f053b5b01f1c51be4e0ca1fad5521b36"
+    }
+  },
+  "lean_args": [
+    "-j",
+    "1",
+    "-t",
+    "0"
+  ],
+  "module_count": 207
+}

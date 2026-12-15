@@ -1,0 +1,9 @@
+{
+  "compiler": "Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "file": "HuppertSingle.lean",
+  "sha256": "f775dc479ac980522f176214d291dad689e8e3fead4039ae2fb1eb5bb24f8f23",
+  "lines": 22474,
+  "generated_from_modules": true,
+  "local_imports": false,
+  "exit": 0
+}

@@ -1,0 +1,43 @@
+name = "huppert_class_sizes"
+version = "0.2.0"
+defaultTargets = ["Huppert"]
+
+[[require]]
+name = "Cli"
+path = "dependencies/Cli"
+
+[[require]]
+name = "LeanSearchClient"
+path = "dependencies/LeanSearchClient"
+
+[[require]]
+name = "Qq"
+path = "dependencies/Qq"
+
+[[require]]
+name = "aesop"
+path = "dependencies/aesop"
+
+[[require]]
+name = "batteries"
+path = "dependencies/batteries"
+
+[[require]]
+name = "importGraph"
+path = "dependencies/importGraph"
+
+[[require]]
+name = "mathlib"
+path = "dependencies/mathlib"
+
+[[require]]
+name = "plausible"
+path = "dependencies/plausible"
+
+[[require]]
+name = "proofwidgets"
+path = "dependencies/proofwidgets"
+
+[[lean_lib]]
+name = "Huppert"
+leanOptions = {maxHeartbeats = 0}

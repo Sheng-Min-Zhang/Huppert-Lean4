@@ -1,0 +1,736 @@
+'Huppert.classSize_eq_orbit_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.classSize_map_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.classSize_pow_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.not_dvd_classSize_iff_exists_sylow_centralized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Distribution.exists_weighted_witness_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Distribution.exists_simultaneous_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Distribution.exists_strict_event_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.distribution_from_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Distribution.uniform_expectation_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.first_bound_of_partition_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Arithmetic.partition_boundary_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Bipartite.exists_right_with_two_left_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.AffineSum.permHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.coset_lemma_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.coset_lemma_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.coset_transfer_pair_at_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.dvd_card_commutator_iff_one_lt_normalizerCentralizerIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.exists_class_meeting_derived_subset_gt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.derivedPrimes_card_bound_sub_of_nonabelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.classPrimes_eq_center_index_primeFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.leastClassPrime_le_normalizerCentralizerIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.exists_weighted_distribution_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.exists_weighted_witness_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.weighted_bound_of_structural_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.first_bound_of_structural_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.exists_multiplier_extension_of_transitive_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.orbit_ncard_dvd_of_surjective_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.exists_block_affine_hom_of_transitive_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.BlockCoordinates.assemble_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.BlockCoordinates.coordinates_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.BlockCoordinates.affine_block_lemma_of_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.PrimeSelection.manuscript_prime_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.PrimeModuli.pairwise_coprime_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.SimultaneousResidues.exists_nat_affine_eq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Coloring.coloring_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.AffineDichotomy.stabilizer_index_of_nontrivial_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.AffineDichotomy.prime_power_orbits_of_trivial_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.MinimalQuotient.exists_minimal_with_derived_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.MinimalQuotient.exists_prime_lost_by_normal_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.normal_pSubgroup_le_center_of_not_mem_derivedPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.MinimalStructure.frattini_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.ProductSurjectivity.surjective_of_sylow_normal_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.ProductSurjectivity.normalClosure_eq_top_of_prime_normal_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Huppert.first_bound_of_partition_cover.{u_1} {G : Type u_1} [Group G] [Fintype G] (a b gamma : Finset ℕ) (x : G)
+  (ν : Huppert.Distribution G) (hne : (Huppert.classPrimes G).Nonempty)
+  (hcover : ∀ p ∈ Huppert.classPrimes G, p ∈ a ∨ p ∈ b ∨ p ∈ gamma) (ha : ∀ p ∈ a, p ∈ Huppert.primeSupport x)
+  (hb : ∀ p ∈ b, (ν.event fun y => p ∈ Huppert.primeSupport y) = 1)
+  (hgamma : ∀ p ∈ gamma, 1 / 2 < ν.event fun y => p ∈ Huppert.primeSupport y) : Huppert.rho G + 1 ≤ 3 * Huppert.sigma G
+Huppert.distribution_from_partition.{u_1, u_2} {X : Type u_1} {P : Type u_2} [Fintype X] (primes a b g : Finset P)
+  (E : P → X → Prop) (x : X) (ν : Huppert.Distribution X) (r : ℝ) (hr : 2 ≤ r)
+  (hcover : ∀ p ∈ primes, p ∈ a ∨ p ∈ b ∨ p ∈ g) (ha : ∀ p ∈ a, E p x) (hb : ∀ p ∈ b, ν.event (E p) = 1)
+  (hg : ∀ p ∈ g, 1 - 1 / r < ν.event (E p)) : ∃ μ, ∀ p ∈ primes, (r - 1) / (2 * r - 1) < μ.event (E p)
+Huppert.Distribution.exists_strict_event_distribution.{u_1, u_2} {X : Type u_1} [Fintype X] {P : Type u_2}
+  (μ : Huppert.Distribution X) (E : P → X → Prop) (s : Finset P) (c : P → ℝ) (hfull : ∀ (x : X), 0 < μ.mass x)
+  (hbound : ∀ p ∈ s, c p ≤ μ.event (E p))
+  (hpairs : ∀ p ∈ s, μ.event (E p) = c p → ∃ u v, E p u ∧ ¬E p v ∧ ∀ (q : P), E q v → E q u) :
+  ∃ ν, (∀ (x : X), 0 < ν.mass x) ∧ (∀ (q : P), μ.event (E q) ≤ ν.event (E q)) ∧ ∀ p ∈ s, c p < ν.event (E p)
+Huppert.coset_lemma_strict.{u_1} {G : Type u_1} [Group G] [Fintype G] (K : Subgroup G) [K.Normal] (x : G) (r : ℕ)
+  (hr : Nat.Prime r) (hindex : ∀ p ∈ Huppert.cosetGamma K, r ≤ Huppert.sylowNormalizerIndex p ↥K)
+  (hcop : (orderOf ((QuotientGroup.mk' K) x)).Coprime r) :
+  ∃ ν, ∀ p ∈ Huppert.cosetGamma K, 1 - 1 / ↑r < ν.event fun g => p ∣ Huppert.classSize ↑g
+Huppert.exists_class_meeting_derived_subset_gt_half.{u_1} {G : Type u_1} [Group G] [Fintype G] (eta : Finset ℕ)
+  (hne : eta.Nonempty) (heta : eta ⊆ Huppert.derivedPrimes G) :
+  ∃ x, ↑eta.card / 2 < ↑(Huppert.primeSupport x ∩ eta).card
+Huppert.exists_weighted_distribution_of_partition.{u_1} {G : Type u_1} [Group G] [Fintype G]
+  (hne : (Huppert.classPrimes G).Nonempty) (K : Subgroup G) [K.Normal] (x g₀ : G) (β : Finset ℕ)
+  (hα : Huppert.classPrimes G \ (β ∪ Huppert.cosetGamma K) ⊆ Huppert.primeSupport g₀)
+  (hβ : ∀ (g : Huppert.CosetSample K x), β ⊆ Huppert.primeSupport ↑g)
+  (hcop : (orderOf ((QuotientGroup.mk' K) x)).Coprime (Huppert.leastClassPrime G hne)) :
+  ∃ μ,
+    ∀ (p : Huppert.PrimeIndex G),
+      (↑(Huppert.leastClassPrime G hne) - 1) / (2 * ↑(Huppert.leastClassPrime G hne) - 1) <
+        μ.event (Huppert.primeEvent p)
+Huppert.weighted_bound_of_structural_partition.{u_1} {G : Type u_1} [Group G] [Fintype G]
+  (hne : (Huppert.classPrimes G).Nonempty) (K : Subgroup G) [K.Normal] (x g₀ : G) (β : Finset ℕ)
+  (hα : Huppert.classPrimes G \ (β ∪ Huppert.cosetGamma K) ⊆ Huppert.primeSupport g₀)
+  (hβ : ∀ (g : Huppert.CosetSample K x), β ⊆ Huppert.primeSupport ↑g)
+  (hcop : (orderOf ((QuotientGroup.mk' K) x)).Coprime (Huppert.leastClassPrime G hne)) (w : Huppert.PrimeIndex G → ℝ)
+  (hw : ∀ (p : Huppert.PrimeIndex G), 0 ≤ w p) (hwpos : ∃ p, 0 < w p) :
+  ∑ p, w p <
+    (2 * ↑(Huppert.leastClassPrime G hne) - 1) / (↑(Huppert.leastClassPrime G hne) - 1) * Huppert.maxWeightedScore w
+Huppert.BlockCoordinates.affine_block_lemma_of_internal.{u_1, u_2, u_3, u_4, u_5} {k : Type u_1} {W : Type u_2}
+  {Ω : Type u_3} {H : Type u_4} {R : Type u_5} [Field k] [AddCommGroup W] [Module k W] [Fintype Ω] [DecidableEq Ω]
+  [Group H] [MulAction H Ω] [DistribMulAction H W] [CommRing R] (V : Ω → Submodule k W)
+  (hperm : ∀ (g : H) (j : Ω), ∀ v ∈ V j, g • v ∈ V (g • j)) (j₀ : Ω) (t : Ω → H) (ht : ∀ (j : Ω), t j • j₀ = j)
+  (hd : DirectSum.IsInternal V) (J : Subgroup H) [J.Normal] [MulAction.IsPretransitive (↥J) Ω]
+  (htJ : ∀ (j : Ω), t j ∈ J) (lambda : ↥(MulAction.stabilizer H j₀) →* Rˣ)
+  (hkill : ∀ (s : ↥(MulAction.stabilizer H j₀)), ↑s ∈ J → lambda s = 1) (c₀ : ↥(MulAction.stabilizer H j₀) → R)
+  (hc₀ : ∀ (a b : ↥(MulAction.stabilizer H j₀)), c₀ (a * b) = ↑(lambda a) * c₀ b + c₀ a)
+  (f : Huppert.BlockCoordinates.NonzeroBlock V j₀ → R) (honto : Function.Surjective f)
+  (hf :
+    ∀ (h : ↥(MulAction.stabilizer H j₀)) (u : Huppert.BlockCoordinates.NonzeroBlock V j₀),
+      f (Huppert.BlockCoordinates.stabilizerAct V hperm j₀ h u) = ↑(lambda h) * f u + c₀ h) :
+  have hs := ⋯;
+  ∃ chi phi,
+    (∀ (s : ↥(MulAction.stabilizer H j₀)), chi ↑s = lambda s) ∧
+      (∀ a ∈ J, chi a = 1) ∧
+        (∀ (g : H) (y : R), ↑(phi g) y = ↑(chi g) * y + ∑ j, c₀ (Huppert.blockTransition j₀ t ht g j)) ∧
+          (∀ (g : H) (w : ↥(Huppert.BlockCoordinates.fullSupport V hs hperm)),
+              Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f (g • w) =
+                ↑(phi g) (Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f w)) ∧
+            Function.Surjective (Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f) ∧
+              ∀ (w : ↥(Huppert.BlockCoordinates.fullSupport V hs hperm)),
+                (MulAction.stabilizer (↥phi.range)
+                      (Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f w)).index ∣
+                  (MulAction.stabilizer H ↑w).index
+Huppert.PrimeSelection.manuscript_prime_selection {r q v : ℕ} (hr : Nat.Prime r) (hq : Nat.Prime q) (hodd : Odd q)
+  (hv : 0 < v) : ∃ ell, Nat.Prime ell ∧ Odd ell ∧ orderOf ↑r = q ^ v
+Huppert.Coloring.coloring_lemma.{u_1, u_2} {H : Type u_1} {Ω : Type u_2} [Group H] [MulAction H Ω] [Finite H] [Finite Ω]
+  [IsSolvable H] (τ : Set ℕ) (b : ℕ) (hb : b ∈ τ) (Y : Subgroup H) [Y.Normal] [IsMulCommutative (H ⧸ Y)]
+  (havoid : ∀ p ∈ τ, ¬p ∣ Nat.card ↥Y)
+  (hGluck : ∀ (N : Subgroup (Huppert.Coloring.PermutationImage H Ω)), Huppert.Coloring.GluckRegularSubsetInput (↥N) Ω)
+  (hSabatini : Huppert.Coloring.SabatiniThreeColourInput (Huppert.Coloring.PermutationImage H Ω) Ω) :
+  (∃ c,
+      ∀ q ∈ τ,
+        Nat.Prime q →
+          q ≠ b → ∀ (Q : Sylow q H), ↑Q ≤ Huppert.Coloring.colorStabilizer c → ∀ h ∈ Q, ∀ (ω : Ω), h • ω = ω) ∧
+    (b = 2 →
+      ∃ c,
+        ∀ q ∈ τ,
+          Nat.Prime q →
+            q ≠ b → ∀ (Q : Sylow q H), ↑Q ≤ Huppert.Coloring.colorStabilizer c → ∀ h ∈ Q, ∀ (ω : Ω), h • ω = ω)
+Huppert.MinimalStructure.frattini_eq_bot.{u_1} {G : Type u_1} [Group G] [Fintype G] {tau : Finset ℕ}
+  {N : Huppert.MinimalQuotient.NormalKernel G} (hN : Huppert.MinimalQuotient.IsMinimal tau N)
+  (hdis : Disjoint tau (Huppert.derivedPrimes G)) : frattini (G ⧸ N.subgroup) = ⊥
+'Huppert.center_inf_commutator_le_frattini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.MinimalStructure.center_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.ComplementReduction.exists_complement_and_semidirect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.exists_socle_directProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.fitting_eq_socle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.IsMinimalNormal.exists_prime_exponent_and_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.IsMinimalNormal.linearRepresentation_isIrreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.IsMinimalNormal.linearRepresentation_isSimpleModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.MinimalStructure.not_dvd_card_socle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.MinimalStructure.exists_central_prime_order_element_fixedPointFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.normalHallSubgroup_quotient_isMulCommutative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.MinimalStructure.minimal_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.ProductFrobenius.product_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.SemilinearFixedPoint.automorphismPart_eq_one_of_prime_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.FiniteFieldResidueMultiplier.exists_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.FiniteFieldGaloisCoordinates.fieldResidue_galois' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.SemilinearPrimePowerAffine.affine_two_power_isPGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Huppert.MinimalStructure.minimal_lemma.{u_1} {G : Type u_1} [Group G] [Fintype G] [IsSolvable G] {tau : Finset ℕ}
+  {N : Huppert.MinimalQuotient.NormalKernel G} (hN : Huppert.MinimalQuotient.IsMinimal tau N)
+  (hdis : Disjoint tau (Huppert.derivedPrimes G)) :
+  let X := G ⧸ N.subgroup;
+  Huppert.fitting X = Huppert.socle X ∧
+    (∀ q ∈ tau, ¬q ∣ Nat.card ↥(Huppert.socle X)) ∧
+      ∃ H,
+        (Huppert.socle X).IsComplement' H ∧
+          Function.Injective ⇑(Huppert.ComplementReduction.complementAction (Huppert.socle X) H) ∧
+            Nonempty (↥(Huppert.socle X) ⋊[Huppert.ComplementReduction.complementAction (Huppert.socle X) H] ↥H ≃* X) ∧
+              (∃ s,
+                  (∀ A ∈ s, Huppert.IsMinimalNormal (Huppert.socleImage A)) ∧
+                    s.SupIndep id ∧ s.sup id = ⊤ ∧ Nonempty (((i : ↥s) → ↥↑i) ≃* ↥(Huppert.socle X))) ∧
+                (∃ Y,
+                    ∃ (hY : Y.Normal),
+                      IsMulCommutative (↥H ⧸ Y) ∧
+                        (∀ q ∈ tau, ¬q ∣ Nat.card ↥Y) ∧ ∀ (q : ℕ), Nat.Prime q → q ∣ Y.index → q ∈ tau) ∧
+                  ∀ (D : Subgroup X),
+                    Huppert.IsMinimalNormal D →
+                      ∃ b ∈ tau,
+                        Nat.Prime b ∧
+                          ∃ z,
+                            orderOf z = b ∧
+                              z ∈ Subgroup.center ↥H ∧
+                                D ⊓ Subgroup.centralizer {↑z} = ⊥ ∧
+                                  ∀ (E : Subgroup X),
+                                    Huppert.IsMinimalNormal E → E ≠ D → E ⊓ Subgroup.centralizer {↑z} = E
+Huppert.ProductFrobenius.product_lemma.{u_1, u_2} {ι : Type u_1} {H : Type u_2} [Fintype ι] [Group H] [Finite H]
+  (ell q a : ι → ℕ) (hell : ∀ (i : ι), Nat.Prime (ell i)) (hq : ∀ (i : ι), Nat.Prime (q i)) (ha : ∀ (i : ι), 0 < a i)
+  (hqin : Function.Injective q) (hell_avoid : ∀ (i j : ι), ell i ≠ q j)
+  (phi : (i : ι) → Multiplicative (ZMod (q i ^ a i)) →* MulAut (Multiplicative (ZMod (ell i))))
+  (hfaithful : ∀ (i : ι), Function.Injective ⇑(phi i))
+  (psi : (i : ι) → H →* Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i))
+  (hsurjective : ∀ (i : ι), Function.Surjective ⇑(psi i)) :
+  Function.Surjective ⇑(MonoidHom.pi psi) ∧
+    (∀ (u : (i : ι) → Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i)),
+        (∀ (i : ι), u i ∈ SemidirectProduct.inl.range) →
+          (∀ (i : ι), u i ≠ 1) →
+            (orderOf u).primeFactors = Finset.image ell Finset.univ ∧
+              Huppert.primeSupport u = Finset.image q Finset.univ) ∧
+      ∀ (B : Subgroup ((i : ι) → Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i))),
+        Huppert.ProductFrobenius.IsHallFor (Set.range q) B →
+          IsCyclic ↥B ∧
+            ∀ (c : ↥B), Subgroup.zpowers c = ⊤ → Subgroup.normalClosure {↑c} = ⊤ ∧ Huppert.classSize ↑c = ∏ i, ell i
+Huppert.IsMinimalNormal.linearRepresentation_isIrreducible.{u_1} {G : Type u_1} [Group G] [Finite G] [IsSolvable G]
+  {N : Subgroup G} (hN : Huppert.IsMinimalNormal N) (V H : Subgroup G) [IsMulCommutative ↥V] (hNV : N ≤ V)
+  (hVH : V ⊔ H = ⊤) : (hN.linearRepresentation H).IsIrreducible
+Huppert.SemilinearFixedPoint.automorphismPart_eq_one_of_prime_order.{u_1, u_2} {G : Type u_1} {E : Type u_2} [Group G]
+  [Field E] [Finite G] (theta : G →* E ≃+* E) (a : G → Eˣ) (ha : ∀ (g h : G), ↑(a (g * h)) = ↑(a g) * (theta g) ↑(a h))
+  (z : G) (hz : Nat.Prime (orderOf z)) (hfixed : ∀ (y : E), ↑(a z) * (theta z) y = y → y = 0) : theta z = 1
+Huppert.FiniteFieldResidueMultiplier.exists_multiplier.{u_1} {r q ell v n0 : ℕ} [Fact (Nat.Prime r)]
+  [Fact (Nat.Prime ell)] (E : Type u_1) [Field E] [Finite E] [Algebra (ZMod r) E] (hq : Nat.Prime q)
+  (hdegree : Module.finrank (ZMod r) E = q ^ v * n0) (horder : orderOf ↑r = q ^ v) (hcop : q.Coprime n0) :
+  ∃ f,
+    ↑(f (FiniteField.frobeniusAlgEquivOfAlgebraic (ZMod r) E)) = ↑r ∧
+      Nat.card ↥f.range = q ^ v ∧
+        Nat.card ↥f.ker = n0 ∧
+          (∀ (P : Subgroup Gal(E/ZMod r)),
+              IsPGroup q ↥P → Function.Injective ⇑(f.comp P.subtype) ∧ Nat.card ↥(Subgroup.map f P) = Nat.card ↥P) ∧
+            ∀ (J : Subgroup Gal(E/ZMod r)), (Nat.card ↥J).Coprime q → J ≤ f.ker
+Huppert.FiniteFieldGaloisCoordinates.fieldResidue_galois.{u_1, u_2} (K : Type u_1) (E : Type u_2) [Field K] [Fintype K]
+  [Field E] [Algebra K E] [Finite E] (xi : Eˣ) (hxi : ∀ (u : Eˣ), u ∈ Subgroup.zpowers xi) {m : ℕ}
+  (hm : m ∣ Nat.card E - 1) (s : Gal(E/K)) :
+  ∃ k,
+    ∀ (a : Eˣ) (x : Huppert.FiniteFieldCoordinates.NonzeroField),
+      Huppert.FiniteFieldCoordinates.fieldResidue xi hxi hm
+          (Huppert.FiniteFieldCoordinates.semilinearImage a s.toRingEquiv x) =
+        ↑(Fintype.card K) ^ ↑k * Huppert.FiniteFieldCoordinates.fieldResidue xi hxi hm x +
+          Huppert.FiniteFieldCoordinates.residue xi hxi hm a
+'Huppert.RepresentationBlocks.exists_minimal_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.RepresentationBlocks.blockRepresentation_isIrreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.RepresentationBlocks.blockRepresentation_isPrimitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.RepresentationBlocks.prime_order_stabilizes_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.RepresentationBlocks.block_prime_order_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.SemilinearAction.Model.central_prime_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.SemilinearColorKernel.coprime_subgroup_fixes_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.SemilinearTwoAction.exists_model_residue_excluding_every_sylow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.InvariantSylow.exists_invariant_sylow_containing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.CoprimeAction.normalHall_centralizer_index_gives_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.CoprimeAction.exists_neighbor_of_normalHall_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.CoprimeAction.normalHall_commutator_data_of_unique_neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.CoprimeAction.quotient_map_le_center_of_commutator_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.remaining_prime_dvd_classSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.alpha_subset_primeSupport_of_index_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.primeSupport_left_subset_lift_of_commute_of_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.ProductFrobenius.exists_partition_coset_of_factor_epimorphisms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.ProductFrobenius.exists_commuting_hall_normal_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.exists_isHallFor_le_of_disjoint_derivedPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.RepresentationBlocks.blockRepresentation_isPrimitive.{u_1, u_2, u_3} {k : Type u_1} {H : Type u_2}
+  {W : Type u_3} [Field k] [Group H] [AddCommGroup W] [Module k W] (rho : Representation k H W) [Finite W]
+  [rho.IsIrreducible] (S : Huppert.RepresentationBlocks.System rho) (hS : S.IsMinimal) (U : ↥S.blocks) :
+  Huppert.RepresentationBlocks.IsPrimitive (Huppert.RepresentationBlocks.blockRepresentation rho ↑U)
+Huppert.SemilinearTwoAction.exists_model_residue_excluding_every_sylow.{u_1, u_2, u_3, u_4} (K : Type u_1)
+  (E : Type u_2) [Field K] [Fintype K] [Field E] [Algebra K E] [Finite E] {H : Type u_3} [Group H] (xi : Eˣ)
+  (hxi : ∀ (u : Eˣ), u ∈ Subgroup.zpowers xi) [Finite H] {W : Type u_4} [AddCommGroup W] [Module K W]
+  {rho : Representation K H W} (model : Huppert.SemilinearAction.Model K E rho) (hodd : Odd (Fintype.card K))
+  (P : Subgroup H) (hP : 2 ∣ Nat.card ↥(Subgroup.map (Huppert.SemilinearAction.galoisPart K E model.hom) P)) :
+  ∃ k,
+    ∃ (hm : 2 ^ (k + 1) ∣ Nat.card E - 1),
+      ∃ y,
+        ∀ (w : Huppert.SemilinearAction.NonzeroVector W),
+          Huppert.SemilinearAction.Model.residue K E model xi hxi hm w = y → ∀ (Q : Sylow 2 H), ∃ g ∈ Q, (rho g) ↑w ≠ ↑w
+Huppert.CoprimeAction.normalHall_commutator_data_of_unique_neighbor.{u_1} {G : Type u_1} [Group G] [Fintype G] {p q : ℕ}
+  (tau : Finset ℕ) (hprime : ∀ r ∈ tau, Nat.Prime r) (hdis : Disjoint tau (Huppert.derivedPrimes G)) (hqtau : q ∈ tau)
+  (A : Subgroup G) [IsMulCommutative ↥A] (hcomp : (Huppert.normalHallSubgroup tau hprime).IsComplement' A)
+  (Q : Sylow q G) (hQA : ↑Q ≤ A) (hqclass : q ∈ Huppert.classPrimes G) (hp : Nat.Prime p)
+  (hunique : ∀ r ∈ Huppert.derivedPrimes G, q ∣ Huppert.sylowNormalizerIndex r G → r = p) :
+  have M := ⁅Huppert.normalHallSubgroup tau hprime, ↑Q⁆;
+  M.Normal ∧ M ≠ ⊥ ∧ IsPGroup p ↥M ∧ ∃ a ∈ ↑Q, a ∉ Subgroup.centralizer ↑M
+Huppert.ProductFrobenius.exists_partition_coset_of_factor_epimorphisms.{u_1, u_2} {G : Type u_1} {ι : Type u_2}
+  [Group G] [Fintype G] [Fintype ι] (hne : (Huppert.classPrimes G).Nonempty) (ell q a : ι → ℕ)
+  (hell : ∀ (i : ι), Nat.Prime (ell i)) (hq : ∀ (i : ι), Nat.Prime (q i)) (ha : ∀ (i : ι), 0 < a i)
+  (hqin : Function.Injective q) (hell_avoid : ∀ (i j : ι), ell i ≠ q j)
+  (phi : (i : ι) → Multiplicative (ZMod (q i ^ a i)) →* MulAut (Multiplicative (ZMod (ell i))))
+  (hfaithful : ∀ (i : ι), Function.Injective ⇑(phi i))
+  (psi : (i : ι) → G →* Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i))
+  (hpsi : ∀ (i : ι), Function.Surjective ⇑(psi i)) :
+  ∃ x,
+    (∀ (g : Huppert.CosetSample (MonoidHom.pi psi).ker x), Finset.image q Finset.univ ⊆ Huppert.primeSupport ↑g) ∧
+      (orderOf ((QuotientGroup.mk' (MonoidHom.pi psi).ker) x)).Coprime (Huppert.leastClassPrime G hne)
+Huppert.ProductFrobenius.exists_commuting_hall_normal_generator.{u_1, u_2, u_3} {H : Type u_1} {ι : Type u_2} [Group H]
+  [Fintype ι] [Fintype H] {X : Type u_3} [Group X] (j : H →* X) (w : X) (ell q a : ι → ℕ)
+  (hell : ∀ (i : ι), Nat.Prime (ell i)) (hq : ∀ (i : ι), Nat.Prime (q i)) (ha : ∀ (i : ι), 0 < a i)
+  (hqin : Function.Injective q) (hell_avoid : ∀ (i k : ι), ell i ≠ q k)
+  (phi : (i : ι) → Multiplicative (ZMod (q i ^ a i)) →* MulAut (Multiplicative (ZMod (ell i))))
+  (hfaithful : ∀ (i : ι), Function.Injective ⇑(phi i))
+  (psi : H →* (i : ι) → Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i)) (hpsi : Function.Surjective ⇑psi)
+  (hdis : Disjoint (Finset.image q Finset.univ) (Huppert.derivedPrimes ↥(Subgroup.comap j (Subgroup.centralizer {w}))))
+  (hindex : ∀ (i : ι), ¬q i ∣ (Subgroup.comap j (Subgroup.centralizer {w})).index)
+  (havoid : ∀ (i : ι), ¬q i ∣ orderOf w) :
+  ∃ b,
+    Commute w (j b) ∧
+      (orderOf w).Coprime (orderOf (j b)) ∧ Subgroup.normalClosure {psi b} = ⊤ ∧ Huppert.classSize (psi b) = ∏ i, ell i
+Huppert.alpha_subset_primeSupport_of_index_cover.{u_1, u_2} {G : Type u_1} {L : Type u_2} [Group G] [Group L]
+  [Fintype G] (phi : G →* L) (hphi : Function.Surjective ⇑phi) (g : G) (hgen : Subgroup.normalClosure {phi g} = ⊤)
+  (beta zeta : Finset ℕ) (hindex : phi.ker.index.primeFactors ⊆ beta ∪ zeta)
+  (hinitial : Huppert.classPrimes G \ (Huppert.derivedPrimes G ∪ beta) ∪ zeta ⊆ Huppert.primeSupport g) :
+  Huppert.classPrimes G \ (beta ∪ Huppert.cosetGamma phi.ker) ⊆ Huppert.primeSupport g
+'Huppert.LinearClassification.exists_nonzero_full_support_of_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.LinearClassification.exists_actual_block_full_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.LinearClassification.isSemilinear_block_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.RepresentationBlocks.System.blockImageSylow_semilinear_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.RepresentationBlocks.System.affine_block_of_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.BlockCoordinates.exists_fullSupport_with_affine_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.BlockCoordinates.exists_central_threeColor_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.SemidirectPartition.exists_partition_data_of_semidirect_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.SemidirectPartition.weighted_bound_of_semidirect_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.SemidirectPartition.first_bound_of_semidirect_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.second_bound_of_structural_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.second_bound_sub_of_structural_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.SemidirectPartition.second_bound_of_semidirect_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Huppert.normalizer_graph_extremal_cardinalities_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.LinearClassification.LiuYangQuotedInput.{u_2, u_3} {M : Type u_2} {V : Type u_3} [Group M] [AddCommGroup V]
+  (r : ℕ) [Fact (Nat.Prime r)] [Module (ZMod r) V] (rho : Representation (ZMod r) M V) : Prop
+Huppert.LinearClassification.CliffordHomogeneousDecompositionInput.{u_1, u_2, u_3} {K : Type u_1} {M : Type u_2}
+  {V : Type u_3} [Field K] [Group M] [AddCommGroup V] [Module K V] (rho : Representation K M V) : Prop
+Huppert.LinearClassification.exists_nonzero_full_support_of_primitive.{u_2, u_3} {M : Type u_2} {V : Type u_3} [Group M]
+  [AddCommGroup V] (r : ℕ) [Fact (Nat.Prime r)] [Module (ZMod r) V] (rho : Representation (ZMod r) M V) [Finite M]
+  [Finite V] [IsSolvable M] [rho.IsIrreducible] [Nontrivial V]
+  (hLiuYang : Huppert.LinearClassification.LiuYangQuotedInput r rho)
+  (hClifford : Huppert.LinearClassification.CliffordHomogeneousDecompositionInput rho)
+  (hfaithful : Function.Injective ⇑rho) (hprimitive : Huppert.RepresentationBlocks.IsPrimitive rho)
+  (hnonsemi : ¬Huppert.LinearClassification.IsSemilinear r rho) (z : M) (hz : z ∈ Subgroup.center M)
+  (hzprime : Nat.Prime (orderOf z)) (hcomm : ∀ (P : Sylow (orderOf z) M), ∀ a ∈ P, ∀ b ∈ P, a * b = b * a) :
+  ∃ v, v ≠ 0 ∧ Huppert.LinearClassification.FullPrimeSupport rho v
+Huppert.RepresentationBlocks.System.affine_block_of_model.{u_1, u_2, u_3, u_4} {k : Type u_1} {H : Type u_2}
+  {W : Type u_3} [Field k] [Group H] [AddCommGroup W] [Module k W] {rho : Representation k H W}
+  (S : Huppert.RepresentationBlocks.System rho) (E : Type u_4) [Field E] [Algebra k E] (U : ↥S.blocks)
+  (model : Huppert.SemilinearAction.Model k E (Huppert.RepresentationBlocks.blockRepresentation rho ↑U)) (xi : Eˣ)
+  (hxi : ∀ (a : Eˣ), a ∈ Subgroup.zpowers xi) {m : ℕ} (hm : m ∣ Nat.card E - 1) [Fintype k] [Finite E] (J : Subgroup H)
+  [J.Normal] [MulAction.IsPretransitive ↥J ↥S.blocks] (t : ↥S.blocks → H) (ht : ∀ (V : ↥S.blocks), t V • U = V)
+  (_htJ : ∀ (V : ↥S.blocks), t V ∈ J)
+  (_hkill :
+    ∀ (s : ↥(Huppert.RepresentationBlocks.stabilizer rho ↑U)),
+      ↑s ∈ J → (Huppert.SemilinearActionResidue.multiplier k E hm model.hom) s = 1) :
+  let V := fun B => ↑B;
+  have hs := ⋯;
+  have f := S.blockResidue E U model xi hxi hm;
+  ∃ chi phi,
+    (∀ (s : ↥(Huppert.RepresentationBlocks.stabilizer rho ↑U)),
+        chi ↑s = (Huppert.SemilinearActionResidue.multiplier k E hm model.hom) s) ∧
+      (∀ g ∈ J, chi g = 1) ∧
+        (∀ (g : H) (w : ↥(Huppert.BlockCoordinates.fullSupport V hs ⋯)),
+            Huppert.BlockCoordinates.blockStatistic V hs ⋯ U t ht f (g • w) =
+              ↑(phi g) (Huppert.BlockCoordinates.blockStatistic V hs ⋯ U t ht f w)) ∧
+          Function.Surjective (Huppert.BlockCoordinates.blockStatistic V hs ⋯ U t ht f) ∧
+            ∀ (w : ↥(Huppert.BlockCoordinates.fullSupport V hs ⋯)),
+              (MulAction.stabilizer (↥phi.range) (Huppert.BlockCoordinates.blockStatistic V hs ⋯ U t ht f w)).index ∣
+                (MulAction.stabilizer H ↑w).index
+Huppert.SemidirectPartition.exists_partition_data_of_semidirect_factors.{u_1, u_2, u_3, u_4} {G : Type u_1}
+  {N : Type u_2} {H : Type u_3} {ι : Type u_4} [Group G] [Fintype G] [CommGroup N] [Finite N] [Group H] [Fintype H]
+  [Fintype ι] (hne : (Huppert.classPrimes G).Nonempty) (act : H →* MulAut N) (theta : G →* N ⋊[act] H)
+  (htheta : Function.Surjective ⇑theta) (w : N) (ell q a : ι → ℕ) (hell : ∀ (i : ι), Nat.Prime (ell i))
+  (hq : ∀ (i : ι), Nat.Prime (q i)) (ha : ∀ (i : ι), 0 < a i) (hqin : Function.Injective q)
+  (phi : (i : ι) → Multiplicative (ZMod (q i ^ a i)) →* MulAut (Multiplicative (ZMod (ell i))))
+  (hfaithful : ∀ (i : ι), Function.Injective ⇑(phi i))
+  (psi : (i : ι) → H →* Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i))
+  (hpsi : ∀ (i : ι), Function.Surjective ⇑(psi i))
+  (hdis : Disjoint (Finset.image q Finset.univ) (Huppert.derivedPrimes H))
+  (hbeta : ∀ (i : ι), q i ∉ Huppert.primeSupport (SemidirectProduct.inl w)) (havoid : ∀ (i : ι), ¬q i ∣ Nat.card N)
+  (hinitial :
+    Huppert.classPrimes G \ (Huppert.derivedPrimes G ∪ Finset.image q Finset.univ) ∪ Finset.image ell Finset.univ ⊆
+      Huppert.primeSupport (SemidirectProduct.inl w)) :
+  ∃ x g,
+    Huppert.classPrimes G \
+          (Finset.image q Finset.univ ∪
+            Huppert.cosetGamma (Huppert.SemidirectPartition.factorQuotient act theta psi).ker) ⊆
+        Huppert.primeSupport g ∧
+      (∀ (y : Huppert.CosetSample (Huppert.SemidirectPartition.factorQuotient act theta psi).ker x),
+          Finset.image q Finset.univ ⊆ Huppert.primeSupport ↑y) ∧
+        (orderOf ((QuotientGroup.mk' (Huppert.SemidirectPartition.factorQuotient act theta psi).ker) x)).Coprime
+          (Huppert.leastClassPrime G hne)
+Huppert.SemidirectPartition.second_bound_of_semidirect_factors.{u_1, u_2, u_3, u_4} {G : Type u_1} {N : Type u_2}
+  {H : Type u_3} {ι : Type u_4} [Group G] [Fintype G] [CommGroup N] [Finite N] [Group H] [Fintype H] [Fintype ι]
+  (hne : (Huppert.classPrimes G).Nonempty) (act : H →* MulAut N) (theta : G →* N ⋊[act] H)
+  (htheta : Function.Surjective ⇑theta) (w : N) (ell q a : ι → ℕ) (hell : ∀ (i : ι), Nat.Prime (ell i))
+  (hq : ∀ (i : ι), Nat.Prime (q i)) (ha : ∀ (i : ι), 0 < a i) (hqin : Function.Injective q)
+  (phi : (i : ι) → Multiplicative (ZMod (q i ^ a i)) →* MulAut (Multiplicative (ZMod (ell i))))
+  (hfaithful : ∀ (i : ι), Function.Injective ⇑(phi i))
+  (psi : (i : ι) → H →* Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i))
+  (hpsi : ∀ (i : ι), Function.Surjective ⇑(psi i))
+  (hdis : Disjoint (Finset.image q Finset.univ) (Huppert.derivedPrimes H))
+  (hbeta : ∀ (i : ι), q i ∉ Huppert.primeSupport (SemidirectProduct.inl w)) (havoid : ∀ (i : ι), ¬q i ∣ Nat.card N)
+  (hinitial :
+    Huppert.classPrimes G \ (Huppert.derivedPrimes G ∪ Finset.image q Finset.univ) ∪ Finset.image ell Finset.univ ⊆
+      Huppert.primeSupport (SemidirectProduct.inl w))
+  (hsigma : 2 ≤ Huppert.sigma G) : Huppert.rho G + 2 ≤ 3 * Huppert.sigma G
+Huppert.LinearClassification.semilinearBranch.{u, v} : Huppert.LinearClassification.SemilinearBranch
+Huppert.LinearClassification.linearInput_of_four_literature.{u, v}
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) : Huppert.LinearClassification.LinearInput
+Huppert.exists_partition_of_four_literature.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G]
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) (hne : (Huppert.classPrimes G).Nonempty) :
+  ∃ K,
+    ∃ (hK : K.Normal),
+      ∃ x g,
+        ∃ beta ⊆ Huppert.classPrimes G \ Huppert.derivedPrimes G,
+          Huppert.classPrimes G \ (beta ∪ Huppert.cosetGamma K) ⊆ Huppert.primeSupport g ∧
+            (∀ (y : Huppert.CosetSample K x), beta ⊆ Huppert.primeSupport ↑y) ∧
+              (orderOf ((QuotientGroup.mk' K) x)).Coprime (Huppert.leastClassPrime G hne)
+Huppert.global_theorem_of_four_literature.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G]
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) (hG : ¬IsMulCommutative G) :
+  Huppert.rho G ≤ 3 * Huppert.sigma G - 1 ∧ (2 ≤ Huppert.sigma G → Huppert.rho G ≤ 3 * Huppert.sigma G - 2)
+Huppert.weighted_theorem_of_four_literature.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G]
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) (hG : ¬IsMulCommutative G) :
+  have hne := ⋯;
+  ∃ μ,
+    (∀ (p : Huppert.PrimeIndex G),
+        (↑(Huppert.leastClassPrime G hne) - 1) / (2 * ↑(Huppert.leastClassPrime G hne) - 1) <
+          μ.event (Huppert.primeEvent p)) ∧
+      ∀ (weight : Huppert.PrimeIndex G → ℝ),
+        (∀ (p : Huppert.PrimeIndex G), 0 ≤ weight p) →
+          (∃ p, 0 < weight p) →
+            ∑ p, weight p <
+              (2 * ↑(Huppert.leastClassPrime G hne) - 1) / (↑(Huppert.leastClassPrime G hne) - 1) *
+                Huppert.maxWeightedScore weight
+structure Huppert.LinearClassification.FourLiteratureFor.{u, v} {H : Type u} {W : Type v} [Group H] [AddCommGroup W]
+  (r : ℕ) [Fact (Nat.Prime r)] [Module (ZMod r) W] (rho : Representation (ZMod r) H W) : Prop
+number of parameters: 8
+fields:
+  Huppert.LinearClassification.FourLiteratureFor.liuYang : ∀ (S : Huppert.RepresentationBlocks.System rho),
+      S.IsMinimal →
+        ∀ (U : ↥S.blocks),
+          Huppert.LinearClassification.LiuYangQuotedInput r
+            (Huppert.RepresentationImage.representation (Huppert.RepresentationBlocks.blockRepresentation rho ↑U))
+  Huppert.LinearClassification.FourLiteratureFor.clifford : ∀ (S : Huppert.RepresentationBlocks.System rho),
+      S.IsMinimal →
+        ∀ (U : ↥S.blocks),
+          Huppert.LinearClassification.CliffordHomogeneousDecompositionInput
+            (Huppert.RepresentationImage.representation (Huppert.RepresentationBlocks.blockRepresentation rho ↑U))
+  Huppert.LinearClassification.FourLiteratureFor.gluck : ∀ (S : Huppert.RepresentationBlocks.System rho),
+      S.IsMinimal →
+        ∀ (N : Subgroup (Huppert.Coloring.PermutationImage H ↥S.blocks)),
+          Huppert.Coloring.GluckRegularSubsetInput ↥N ↥S.blocks
+  Huppert.LinearClassification.FourLiteratureFor.sabatini : ∀ (S : Huppert.RepresentationBlocks.System rho),
+      S.IsMinimal → Huppert.Coloring.SabatiniThreeColourInput (Huppert.Coloring.PermutationImage H ↥S.blocks) ↥S.blocks
+constructor:
+  Huppert.LinearClassification.FourLiteratureFor.mk.{u, v} {H : Type u} {W : Type v} [Group H] [AddCommGroup W] {r : ℕ}
+    [Fact (Nat.Prime r)] [Module (ZMod r) W] {rho : Representation (ZMod r) H W}
+    (liuYang :
+      ∀ (S : Huppert.RepresentationBlocks.System rho),
+        S.IsMinimal →
+          ∀ (U : ↥S.blocks),
+            Huppert.LinearClassification.LiuYangQuotedInput r
+              (Huppert.RepresentationImage.representation (Huppert.RepresentationBlocks.blockRepresentation rho ↑U)))
+    (clifford :
+      ∀ (S : Huppert.RepresentationBlocks.System rho),
+        S.IsMinimal →
+          ∀ (U : ↥S.blocks),
+            Huppert.LinearClassification.CliffordHomogeneousDecompositionInput
+              (Huppert.RepresentationImage.representation (Huppert.RepresentationBlocks.blockRepresentation rho ↑U)))
+    (gluck :
+      ∀ (S : Huppert.RepresentationBlocks.System rho),
+        S.IsMinimal →
+          ∀ (N : Subgroup (Huppert.Coloring.PermutationImage H ↥S.blocks)),
+            Huppert.Coloring.GluckRegularSubsetInput ↥N ↥S.blocks)
+    (sabatini :
+      ∀ (S : Huppert.RepresentationBlocks.System rho),
+        S.IsMinimal →
+          Huppert.Coloring.SabatiniThreeColourInput (Huppert.Coloring.PermutationImage H ↥S.blocks) ↥S.blocks) :
+    Huppert.LinearClassification.FourLiteratureFor r rho
+def Huppert.LinearClassification.FourLiteratureInputs.{u, v} : Prop :=
+∀ (H : Type u) [inst : Group H] [Fintype H] [IsSolvable H] (W : Type v) [inst_3 : AddCommGroup W] [Finite W]
+  [Nontrivial W] (r : ℕ) [inst_6 : Fact (Nat.Prime r)] [inst_7 : Module (ZMod r) W] (rho : Representation (ZMod r) H W)
+  [rho.IsIrreducible], Huppert.LinearClassification.FourLiteratureFor r rho
+'Huppert.LinearClassification.semilinearBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.LinearClassification.linearInput_of_four_literature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.exists_partition_of_four_literature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.global_theorem_of_four_literature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.weighted_theorem_of_four_literature' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.lemma_2_1.{u} {G : Type u} [Group G] [Fintype G] (K : Subgroup G) [K.Normal] (x : G) (r : ℕ)
+  (hr : Nat.Prime r) (hindex : ∀ p ∈ Huppert.cosetGamma K, r ≤ Huppert.sylowNormalizerIndex p ↥K) :
+  (∀ p ∈ Huppert.cosetGamma K,
+      (Huppert.Distribution.uniform.event fun g => p ∣ Huppert.classSize ↑g) ≥
+          1 - 1 / ↑(Huppert.sylowNormalizerIndex p ↥K) ∧
+        1 - 1 / ↑(Huppert.sylowNormalizerIndex p ↥K) ≥ 1 - 1 / ↑r) ∧
+    ((orderOf ((QuotientGroup.mk' K) x)).Coprime r →
+      ∃ ν, ∀ p ∈ Huppert.cosetGamma K, (ν.event fun g => p ∣ Huppert.classSize ↑g) > 1 - 1 / ↑r)
+'Huppert.Paper.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.corollary_2_2.{u} {G : Type u} [Group G] [Fintype G] :
+  (∀ (η : Finset ℕ), η.Nonempty → η ⊆ Huppert.derivedPrimes G → ∃ x, ↑η.card / 2 < ↑(Huppert.primeSupport x ∩ η).card) ∧
+    (¬IsMulCommutative G → (Huppert.derivedPrimes G).card ≤ 2 * Huppert.sigma G - 1)
+'Huppert.Paper.corollary_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.lemma_2_3.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G] {tau : Finset ℕ}
+  {N : Huppert.MinimalQuotient.NormalKernel G} (htau : tau ⊆ Huppert.classPrimes G \ Huppert.derivedPrimes G)
+  (hN : Huppert.MinimalQuotient.IsMinimal tau N) :
+  let X := G ⧸ N.subgroup;
+  Huppert.fitting X = Huppert.socle X ∧
+    (∀ q ∈ tau, ¬q ∣ Nat.card ↥(Huppert.socle X)) ∧
+      ∃ H,
+        (Huppert.socle X).IsComplement' H ∧
+          Function.Injective ⇑(Huppert.ComplementReduction.complementAction (Huppert.socle X) H) ∧
+            Nonempty (↥(Huppert.socle X) ⋊[Huppert.ComplementReduction.complementAction (Huppert.socle X) H] ↥H ≃* X) ∧
+              (∃ s,
+                  (∀ A ∈ s, Huppert.IsMinimalNormal (Huppert.socleImage A)) ∧
+                    s.SupIndep id ∧ s.sup id = ⊤ ∧ Nonempty (((i : ↥s) → ↥↑i) ≃* ↥(Huppert.socle X))) ∧
+                (∃ Y,
+                    ∃ (hY : Y.Normal),
+                      IsMulCommutative (↥H ⧸ Y) ∧
+                        (∀ q ∈ tau, ¬q ∣ Nat.card ↥Y) ∧ ∀ (q : ℕ), Nat.Prime q → q ∣ Y.index → q ∈ tau) ∧
+                  ∀ (D : Subgroup X),
+                    Huppert.IsMinimalNormal D →
+                      ∃ b ∈ tau,
+                        Nat.Prime b ∧
+                          ∃ z,
+                            orderOf z = b ∧
+                              z ∈ Subgroup.center ↥H ∧
+                                D ⊓ Subgroup.centralizer {↑z} = ⊥ ∧
+                                  ∀ (E : Subgroup X),
+                                    Huppert.IsMinimalNormal E → E ≠ D → E ⊓ Subgroup.centralizer {↑z} = E
+'Huppert.Paper.lemma_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.lemma_2_4.{u_1, u_2} {H : Type u_1} {Ω : Type u_2} [Group H] [MulAction H Ω] [Finite H] [Finite Ω]
+  [IsSolvable H] (τ : Set ℕ) (b : ℕ) (hb : b ∈ τ) (Y : Subgroup H) [Y.Normal] [IsMulCommutative (H ⧸ Y)]
+  (havoid : ∀ p ∈ τ, ¬p ∣ Nat.card ↥Y)
+  (hGluck : ∀ (N : Subgroup (Huppert.Coloring.PermutationImage H Ω)), Huppert.Coloring.GluckRegularSubsetInput (↥N) Ω)
+  (hSabatini : Huppert.Coloring.SabatiniThreeColourInput (Huppert.Coloring.PermutationImage H Ω) Ω) :
+  (∃ c,
+      ∀ q ∈ τ,
+        Nat.Prime q →
+          q ≠ b → ∀ (Q : Sylow q H), ↑Q ≤ Huppert.Coloring.colorStabilizer c → ∀ h ∈ Q, ∀ (ω : Ω), h • ω = ω) ∧
+    (b = 2 →
+      ∃ c,
+        ∀ q ∈ τ,
+          Nat.Prime q →
+            q ≠ b → ∀ (Q : Sylow q H), ↑Q ≤ Huppert.Coloring.colorStabilizer c → ∀ h ∈ Q, ∀ (ω : Ω), h • ω = ω)
+'Huppert.Paper.lemma_2_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.proposition_3_1.{u, v} (hLit : Huppert.LinearClassification.FourLiteratureInputs) {H : Type u} [Group H]
+  [Fintype H] [IsSolvable H] {W : Type v} [AddCommGroup W] [Finite W] [Nontrivial W] (r : ℕ) [Fact (Nat.Prime r)]
+  [Module (ZMod r) W] (ρ : Representation (ZMod r) H W) [ρ.IsIrreducible] (τ : Set ℕ) (hτ : ∀ p ∈ τ, Nat.Prime p)
+  (hr : r ∉ τ) (Y : Subgroup H) [Y.Normal] [IsMulCommutative (H ⧸ Y)] (hY : ∀ p ∈ τ, ¬p ∣ Nat.card ↥Y)
+  (hi : ∀ (p : ℕ), Nat.Prime p → p ∣ Y.index → p ∈ τ) (z : H) (b : ℕ) (hb : Nat.Prime b) (hbt : b ∈ τ)
+  (hz : orderOf z = b) (hc : z ∈ Subgroup.center H) (hfix : ∀ (w : W), (ρ z) w = w → w = 0) :
+  ∃ w,
+    w ≠ 0 ∧
+      ∀ q ∈ τ,
+        (∃ Q, ∃ h ∈ Q, ∃ v, (ρ h) v ≠ v) →
+          ¬q ∣ (Huppert.LinearClassification.vectorStabilizer ρ w).index →
+            Odd q ∧
+              ∃ ℓ a,
+                Nat.Prime ℓ ∧
+                  1 ≤ a ∧
+                    ℓ ∣ (Huppert.LinearClassification.vectorStabilizer ρ w).index ∧
+                      ∃ φ,
+                        Function.Injective ⇑φ ∧
+                          ∃ N, ∃ (hN : N.Normal), Nonempty (H ⧸ N ≃* Huppert.ProductFrobenius.Factor ℓ q a φ)
+'Huppert.Paper.proposition_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.lemma_3_2 {r q v : ℕ} (hr : Nat.Prime r) (hq : Nat.Prime q) (hodd : Odd q) (hv : 0 < v) :
+  ∃ ell, Nat.Prime ell ∧ Odd ell ∧ orderOf ↑r = q ^ v
+'Huppert.Paper.lemma_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.lemma_3_3.{u_1, u_2, u_3, u_4, u_5} {k : Type u_1} {W : Type u_2} {Ω : Type u_3} {H : Type u_4}
+  {R : Type u_5} [Field k] [AddCommGroup W] [Module k W] [Fintype Ω] [DecidableEq Ω] [Group H] [MulAction H Ω]
+  [DistribMulAction H W] [CommRing R] (V : Ω → Submodule k W) (hperm : ∀ (g : H) (j : Ω), ∀ v ∈ V j, g • v ∈ V (g • j))
+  (j₀ : Ω) (t : Ω → H) (ht : ∀ (j : Ω), t j • j₀ = j) (hd : DirectSum.IsInternal V) (J : Subgroup H) [J.Normal]
+  [MulAction.IsPretransitive (↥J) Ω] (htJ : ∀ (j : Ω), t j ∈ J) (lambda : ↥(MulAction.stabilizer H j₀) →* Rˣ)
+  (hkill : ∀ (s : ↥(MulAction.stabilizer H j₀)), ↑s ∈ J → lambda s = 1) (c₀ : ↥(MulAction.stabilizer H j₀) → R)
+  (hc₀ : ∀ (a b : ↥(MulAction.stabilizer H j₀)), c₀ (a * b) = ↑(lambda a) * c₀ b + c₀ a)
+  (f : Huppert.BlockCoordinates.NonzeroBlock V j₀ → R) (honto : Function.Surjective f)
+  (hf :
+    ∀ (h : ↥(MulAction.stabilizer H j₀)) (u : Huppert.BlockCoordinates.NonzeroBlock V j₀),
+      f (Huppert.BlockCoordinates.stabilizerAct V hperm j₀ h u) = ↑(lambda h) * f u + c₀ h) :
+  have hs := ⋯;
+  ∃ chi phi,
+    (∀ (s : ↥(MulAction.stabilizer H j₀)), chi ↑s = lambda s) ∧
+      (∀ a ∈ J, chi a = 1) ∧
+        (∀ (g : H) (y : R), ↑(phi g) y = ↑(chi g) * y + ∑ j, c₀ (Huppert.blockTransition j₀ t ht g j)) ∧
+          (∀ (g : H) (w : ↥(Huppert.BlockCoordinates.fullSupport V hs hperm)),
+              Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f (g • w) =
+                ↑(phi g) (Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f w)) ∧
+            Function.Surjective (Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f) ∧
+              ∀ (w : ↥(Huppert.BlockCoordinates.fullSupport V hs hperm)),
+                (MulAction.stabilizer (↥phi.range)
+                      (Huppert.BlockCoordinates.blockStatistic V hs hperm j₀ t ht f w)).index ∣
+                  (MulAction.stabilizer H ↑w).index
+'Huppert.Paper.lemma_3_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.lemma_4_1.{u_1, u_2} {ι : Type u_1} {H : Type u_2} [Fintype ι] [Group H] [Finite H] (ell q a : ι → ℕ)
+  (hell : ∀ (i : ι), Nat.Prime (ell i)) (hq : ∀ (i : ι), Nat.Prime (q i)) (ha : ∀ (i : ι), 0 < a i)
+  (hqin : Function.Injective q) (hell_avoid : ∀ (i j : ι), ell i ≠ q j)
+  (phi : (i : ι) → Multiplicative (ZMod (q i ^ a i)) →* MulAut (Multiplicative (ZMod (ell i))))
+  (hfaithful : ∀ (i : ι), Function.Injective ⇑(phi i))
+  (psi : (i : ι) → H →* Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i))
+  (hsurjective : ∀ (i : ι), Function.Surjective ⇑(psi i)) :
+  Function.Surjective ⇑(MonoidHom.pi psi) ∧
+    (∀ (u : (i : ι) → Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i)),
+        (∀ (i : ι), u i ∈ SemidirectProduct.inl.range) →
+          (∀ (i : ι), u i ≠ 1) →
+            (orderOf u).primeFactors = Finset.image ell Finset.univ ∧
+              Huppert.primeSupport u = Finset.image q Finset.univ) ∧
+      ∀ (B : Subgroup ((i : ι) → Huppert.ProductFrobenius.Factor (ell i) (q i) (a i) (phi i))),
+        Huppert.ProductFrobenius.IsHallFor (Set.range q) B →
+          IsCyclic ↥B ∧
+            ∀ (c : ↥B), Subgroup.zpowers c = ⊤ → Subgroup.normalClosure {↑c} = ⊤ ∧ Huppert.classSize ↑c = ∏ i, ell i
+'Huppert.Paper.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.proposition_4_2.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G]
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) (hG : ¬IsMulCommutative G) :
+  ∃ K,
+    ∃ (hK : K.Normal),
+      ∃ x g₀,
+        ∃ β ⊆ Huppert.classPrimes G \ Huppert.derivedPrimes G,
+          (orderOf ((QuotientGroup.mk' K) x)).Coprime (Huppert.leastClassPrime G ⋯) ∧
+            Huppert.classPrimes G \ (β ∪ Huppert.cosetGamma K) ⊆ Huppert.primeSupport g₀ ∧
+              ∀ (g : G), x⁻¹ * g ∈ K → β ⊆ Huppert.primeSupport g
+'Huppert.Paper.proposition_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.theorem_1_2.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G]
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) (hG : ¬IsMulCommutative G) :
+  have p₀ := ↑(Huppert.leastClassPrime G ⋯);
+  ∃ μ,
+    (∀ (p : Huppert.PrimeIndex G), (p₀ - 1) / (2 * p₀ - 1) < μ.event (Huppert.primeEvent p)) ∧
+      ∀ (w : Huppert.PrimeIndex G → ℝ),
+        (∀ (p : Huppert.PrimeIndex G), 0 ≤ w p) →
+          (∃ p, 0 < w p) → ∑ p, w p < (2 * p₀ - 1) / (p₀ - 1) * Huppert.maxWeightedScore w
+'Huppert.Paper.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.unit_weight_max.{u} {G : Type u} [Group G] [Fintype G] :
+  (Huppert.maxWeightedScore fun x => 1) = ↑(Huppert.sigma G)
+'Huppert.Paper.unit_weight_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.unit_weight_bound.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G]
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) (hG : ¬IsMulCommutative G) :
+  have p₀ := ↑(Huppert.leastClassPrime G ⋯);
+  ↑(Huppert.rho G) < (2 * p₀ - 1) / (p₀ - 1) * ↑(Huppert.sigma G) ∧
+    (2 * p₀ - 1) / (p₀ - 1) * ↑(Huppert.sigma G) ≤ 3 * ↑(Huppert.sigma G)
+'Huppert.Paper.unit_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Paper.theorem_1_1.{u} {G : Type u} [Group G] [Fintype G] [IsSolvable G]
+  (hLit : Huppert.LinearClassification.FourLiteratureInputs) (hG : ¬IsMulCommutative G) :
+  Huppert.rho G ≤ 3 * Huppert.sigma G - 1 ∧ (2 ≤ Huppert.sigma G → Huppert.rho G ≤ 3 * Huppert.sigma G - 2)
+'Huppert.Paper.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.cosetMinimum_empty.{u_1} {P : Type u_1} (v : P → ℝ) : Huppert.cosetMinimum ∅ v = 1
+'Huppert.cosetMinimum_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.cosetMinimum_bounds.{u_1} {P : Type u_1} (g : Finset P) (v : P → ℝ) (t : ℝ) (ht : t < 1)
+  (hg : ∀ p ∈ g, t < v p) :
+  t < Huppert.cosetMinimum g v ∧ Huppert.cosetMinimum g v ≤ 1 ∧ ∀ p ∈ g, Huppert.cosetMinimum g v ≤ v p
+'Huppert.cosetMinimum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.explicit_mixture.{u_1, u_2} {X : Type u_1} {P : Type u_2} [Fintype X] (primes a b g : Finset P)
+  (E : P → X → Prop) (x : X) (ν : Huppert.Distribution X) (r : ℝ) (hr : 2 ≤ r)
+  (hcover : ∀ p ∈ primes, p ∈ a ∨ p ∈ b ∨ p ∈ g) (ha : ∀ p ∈ a, E p x) (hb : ∀ p ∈ b, ν.event (E p) = 1)
+  (hg : ∀ p ∈ g, 1 - 1 / r < ν.event (E p)) :
+  have m := Huppert.cosetMinimum g fun p => ν.event (E p);
+  ∃ μ,
+    (∀ (y : X), μ.mass y = (m * (Huppert.Distribution.point x).mass y + ν.mass y) / (1 + m)) ∧
+      (r - 1) / (2 * r - 1) < m / (1 + m) ∧ ∀ p ∈ primes, m / (1 + m) ≤ μ.event (E p)
+'Huppert.explicit_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.ExampleF8.subgroup_orbit (v : Huppert.ExampleF8.E) (hv : v ≠ 0) (hv' : v ≠ 1) :
+  (Set.range fun s => Huppert.ExampleF8.embed s * Huppert.ExampleF8.tr v * (Huppert.ExampleF8.embed s)⁻¹).ncard = 3
+'Huppert.ExampleF8.subgroup_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.ExampleF8.counterexample :
+  ∃ v,
+    v ≠ 0 ∧
+      v ≠ 1 ∧
+        (MulAction.orbit Huppert.ExampleF8.A v).ncard = 3 ∧
+          Huppert.classSize (Huppert.ExampleF8.tr v) = 7 ∧
+            ¬(MulAction.orbit Huppert.ExampleF8.A v).ncard ∣ Huppert.classSize (Huppert.ExampleF8.tr v)
+'Huppert.ExampleF8.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.projection_125_7.{u_1, u_2} {V : Type u_1} {T : Type u_2} [Group V] [Group T] (D : Subgroup (V × T))
+  (hV : Nat.card V = 125) (hT : Nat.card T = 7) (hD : D ⊓ ⊤.prod ⊥ = ⊥) :
+  Function.Injective ⇑((MonoidHom.snd V T).comp D.subtype) ∧ Nat.card ↥D ∣ 7 ∧ D ≤ ⊥.prod ⊤
+'Huppert.Example43.projection_125_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.example43 :
+  Nat.card Huppert.Example43.G = 325500 ∧
+    Nat.card (Huppert.Example43.G ⧸ Huppert.Example43.projection.ker) = 46500 ∧
+      ¬7 ∣ Nat.card (Huppert.Example43.G ⧸ Huppert.Example43.projection.ker) ∧
+        Huppert.classSize Huppert.Example43.g₀ = 21700 ∧
+          7 ∣ Huppert.classSize Huppert.Example43.g₀ ∧
+            ¬7 ∣ Huppert.classSize (Huppert.Example43.projection Huppert.Example43.g₀)
+'Huppert.Example43.example43' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.classSize_g₀ :
+  Nat.card ↥(Subgroup.centralizer {Huppert.Example43.g₀}) = 15 ∧
+    Huppert.classSize Huppert.Example43.g₀ = 21700 ∧ 7 ∣ Huppert.classSize Huppert.Example43.g₀
+'Huppert.Example43.classSize_g₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.quotient_class :
+  Huppert.classSize (SemidirectProduct.inl Huppert.Example43.w) = 124 ∧
+    {2, 3} \ Huppert.primeSupport (SemidirectProduct.inl Huppert.Example43.w) = {3}
+'Huppert.Example43.quotient_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.scalar_centralizer (u : Huppert.Example43.Eˣ) (hu : u ∉ Huppert.Example43.B) :
+  Subgroup.centralizer {SemidirectProduct.inl u} = SemidirectProduct.inl.range
+'Huppert.Example43.scalar_centralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.scalar_class (u : Huppert.Example43.Eˣ) (hu : u ∉ Huppert.Example43.B) :
+  Huppert.classSize (SemidirectProduct.inl u) = 3
+'Huppert.Example43.scalar_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.example43_coset (U : Subgroup Huppert.Example43.Eˣ) (hU : Nat.card ↥U = 31) (u : Huppert.Example43.Eˣ)
+  (hu : u ∈ U) (hne : u ≠ 1) (g : Huppert.Example43.G) :
+  (SemidirectProduct.inr (SemidirectProduct.inl u))⁻¹ * g ∈ Huppert.Example43.K → 3 ∣ Huppert.classSize g
+'Huppert.Example43.example43_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.exists_example43_coset :
+  Huppert.Example43.K.Normal ∧
+    ∃ u,
+      orderOf u = 31 ∧
+        ∀ (g : Huppert.Example43.G),
+          (SemidirectProduct.inr (SemidirectProduct.inl u))⁻¹ * g ∈ Huppert.Example43.K → 3 ∣ Huppert.classSize g
+'Huppert.Example43.exists_example43_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.normal_le_projection_ker (D : Subgroup Huppert.Example43.G) [hD : D.Normal]
+  (hne : ¬Huppert.Example43.vector.range ≤ D) : D ≤ Huppert.Example43.projection.ker
+'Huppert.Example43.normal_le_projection_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.loses_two (D : Subgroup Huppert.Example43.G) [D.Normal] (hd : Huppert.Example43.vector.range ≤ D) :
+  2 ∉ Huppert.classPrimes (Huppert.Example43.G ⧸ D)
+'Huppert.Example43.loses_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Huppert.Example43.minimal_quotient :
+  Huppert.MinimalQuotient.IsMinimal {2, 3} { subgroup := Huppert.Example43.projection.ker, normal := ⋯ }
+'Huppert.Example43.minimal_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ALL_LOCAL_AXIOMS_PASS: 2023 declarations, 1635 theorem constants; only propext, Classical.choice, Quot.sound. Literature parameters remain explicit in theorem types.

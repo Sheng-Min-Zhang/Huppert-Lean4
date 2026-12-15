@@ -1,0 +1,212 @@
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+  1/209  Huppert.Arithmetic
+  2/209  Huppert.AffineGroup
+  3/209  Huppert.CenterFrattini
+  4/209  Huppert.AffineSum
+  5/209  Huppert.BlockCoordinates
+  6/209  Huppert.AffineEquivariance
+  7/209  Huppert.ComplementReduction
+  8/209  Huppert.AffineDichotomy
+  9/209  Huppert.CosetIntersection
+ 10/209  Huppert.Example43Projection
+ 11/209  Huppert.AffineDichotomyFixed
+ 12/209  Huppert.FiniteFieldCoordinates
+ 13/209  Huppert.AffineSemidirect
+ 14/209  Huppert.FiniteFieldMultiplier
+ 15/209  Huppert.FiniteProbability
+ 16/209  Huppert.FiniteFieldGaloisCoordinates
+ 17/209  Huppert.GroupDefinitions
+ 18/209  Huppert.MultiplierExtension
+ 19/209  Huppert.MinimalNormal
+ 20/209  Huppert.NormalGenerationLift
+ 21/209  Huppert.Divisibility
+ 22/209  Huppert.BlockTransitions
+ 23/209  Huppert.PrimeExponentModule
+ 24/209  Huppert.OrbitLabelTransport
+ 25/209  Huppert.CosetPowers
+ 26/209  Huppert.MinimalNormalPrime
+ 27/209  Huppert.CommutingProductSupport
+ 28/209  Huppert.AffineBlocks
+ 29/209  Huppert.ConjugationRepresentation
+ 30/209  Huppert.PrimeFactor
+ 31/209  Huppert.OrbitInvariantLabels
+ 32/209  Huppert.ProductSurjectivity
+ 33/209  Huppert.MinimalNormalRepresentation
+ 34/209  Huppert.PrimeSelection
+ 35/209  Huppert.OrbitColorRepresentatives
+ 36/209  Huppert.BlockOrbitLabels
+ 37/209  Huppert.MinimalNormalIrreducible
+ 38/209  Huppert.PrimeNormalGeneration
+ 39/209  Huppert.PrimeModuli
+ 40/209  Huppert.BlockColorRepresentatives
+ 41/209  Huppert.QuaternionSymbolicHom
+ 42/209  Huppert.AffineSemidirectNormalGeneration
+ 43/209  Huppert.FiniteFieldResidueMultiplier
+ 44/209  Huppert.SemidirectPartitionCentralizer
+ 45/209  Huppert.RepresentationBlocks
+ 46/209  Huppert.ProductFrobenius
+ 47/209  Huppert.SemilinearAction
+ 48/209  Huppert.Example43Class
+ 49/209  Huppert.CentralOrbitSeparation
+ 50/209  Huppert.BlockStabilizer
+ 51/209  Huppert.ExampleF8
+ 52/209  Huppert.CentralThreeRepresentatives
+ 53/209  Huppert.Example43Field
+ 54/209  Huppert.MinimalBlockSystem
+ 55/209  Huppert.ProductFrobeniusTranslations
+ 56/209  Huppert.CentralBlockColorVector
+ 57/209  Huppert.Example43Coset
+ 58/209  Huppert.BlockRefinement
+ 59/209  Huppert.Example43Normal
+ 60/209  Huppert.SemilinearFixedPoint
+ 61/209  Huppert.ProductFrobeniusComplements
+ 62/209  Huppert.SemilinearPrimePowerAffine
+ 63/209  Huppert.PrimitiveBlocks
+ 64/209  Huppert.SemilinearScalar
+ 65/209  Huppert.ProductFrobeniusCyclic
+ 66/209  Huppert.SemilinearTwoArithmetic
+ 67/209  Huppert.PrimeOrderBlocks
+ 68/209  Huppert.ProductFrobeniusNormalClosure
+ 69/209  Huppert.SemilinearActionModel
+ 70/209  Huppert.SemilinearTwoGalois
+ 71/209  Huppert.ProductFrobeniusConjugacy
+ 72/209  Huppert.RepresentationImage
+ 73/209  Huppert.LiuYangInput
+ 74/209  Huppert.SemilinearActionResidue
+ 75/209  Huppert.SemilinearScalarKernel
+ 76/209  Huppert.CliffordInput
+ 77/209  Huppert.ProductFrobeniusHall
+ 78/209  Huppert.LiuYangExceptionalCenters
+ 79/209  Huppert.ProductFrobeniusTheorem
+ 80/209  Huppert.SemilinearColorMultipliers
+ 81/209  Huppert.SemilinearBlockCoordinates
+ 82/209  Huppert.SemilinearModelTransport
+ 83/209  Huppert.SemilinearColorKernel
+ 84/209  Huppert.LiuYangExceptionalTwo
+ 85/209  Huppert.SemilinearOddMultiplier
+ 86/209  Huppert.SimultaneousResidues
+ 87/209  Huppert.SemilinearTwoAction
+ 88/209  Huppert.SolvableSocle
+ 89/209  Huppert.BlockModelTransport
+ 90/209  Huppert.SemilinearModulusFamily
+ 91/209  Huppert.SylowCentralizerCount
+ 92/209  Huppert.SocleFactors
+ 93/209  Huppert.SemilinearSimultaneousChoice
+ 94/209  Huppert.SylowCriterion
+ 95/209  Huppert.SocleDirectProduct
+ 96/209  Huppert.DerivedPrimes
+ 97/209  Huppert.LiuYangFullSupport
+ 98/209  Huppert.NormalSylow
+ 99/209  Huppert.SemilinearBlockTransitions
+100/209  Huppert.Coloring
+101/209  Huppert.CentralPrimeOrbit
+102/209  Huppert.BlockSylow
+103/209  Huppert.CoprimeActionSylow
+104/209  Huppert.ColorVectorSylowExclusion
+105/209  Huppert.NormalizerAction
+106/209  Huppert.InvariantSylowActions
+107/209  Huppert.QuotientCentralTranslate
+108/209  Huppert.BlockSylowNontrivial
+109/209  Huppert.SocleComplement
+110/209  Huppert.InvariantSylowContaining
+111/209  Huppert.SemilinearBlockPullback
+112/209  Huppert.SemilinearBlockSylow
+113/209  Huppert.InvariantSylowAmbient
+114/209  Huppert.SemilinearImageMultiplier
+115/209  Huppert.SemilinearTransportedResidues
+116/209  Huppert.CoprimeActionPrimeIndex
+117/209  Huppert.SemilinearTwoBlock
+118/209  Huppert.SocleFactorEquivariance
+119/209  Huppert.SocleFitting
+120/209  Huppert.SemilinearOrbitResidues
+121/209  Huppert.SocleFactorDetection
+122/209  Huppert.SemilinearScalarBlock
+123/209  Huppert.SocleFactorTransport
+124/209  Huppert.SemilinearActualColor
+125/209  Huppert.SemilinearCRTAssembly
+126/209  Huppert.SemilinearRelevantPrimes
+127/209  Huppert.SylowMovementTransport
+128/209  Huppert.Weighted
+129/209  Huppert.SemilinearResidueColoring
+130/209  Huppert.SemilinearOptionalTwo
+131/209  Huppert.DistributionMap
+132/209  Huppert.Bipartite
+133/209  Huppert.SemilinearSelectedPrimes
+134/209  Huppert.MassTransfer
+135/209  Huppert.SemilinearSelectedPrimeSeparation
+136/209  Huppert.Mixing
+137/209  Huppert.Uniform
+138/209  Huppert.ProbabilityBridge
+139/209  Huppert.FiniteCover
+140/209  Huppert.CentralSylow
+141/209  Huppert.CosetCounting
+142/209  Huppert.LeastPrime
+143/209  Huppert.CosetStrict
+144/209  Huppert.CosetLemma
+145/209  Huppert.CoprimeActionNormalizer
+146/209  Huppert.Nonabelian
+147/209  Huppert.NormalHallComplement
+148/209  Huppert.DerivedStrict
+149/209  Huppert.NormalPSubgroup
+150/209  Huppert.QuotientBridge
+151/209  Huppert.HallImageLift
+152/209  Huppert.NormalHallSplit
+153/209  Huppert.NormalizerUniform
+154/209  Huppert.MinimalQuotient
+155/209  Huppert.CoprimeActionAdjacency
+156/209  Huppert.PartitionPrimes
+157/209  Huppert.CoprimeActionCommutator
+158/209  Huppert.LinearHallPrimes
+159/209  Huppert.HallSylowAbelian
+160/209  Huppert.Example43Minimal
+161/209  Huppert.CoprimeActionDegreeOne
+162/209  Huppert.CoprimeActionNontrivial
+163/209  Huppert.MinimalStructure
+164/209  Huppert.AffineOrbitAlternative
+165/209  Huppert.CoprimeActionUniqueNeighbor
+166/209  Huppert.MinimalCenter
+167/209  Huppert.NonsemilinearBlock
+168/209  Huppert.NormalizerWeightBounds
+169/209  Huppert.PartitionPrimesCover
+170/209  Huppert.MinimalPrimeAvoidance
+171/209  Huppert.ProductFrobeniusDerived
+172/209  Huppert.NonsemilinearLinear
+173/209  Huppert.ProductHallGenerator
+174/209  Huppert.MinimalCentralElements
+175/209  Huppert.LinearInput
+176/209  Huppert.QuotientPrimeKernel
+177/209  Huppert.ProductPartitionCoset
+178/209  Huppert.MinimalFixedPoints
+179/209  Huppert.AffineSelectedTarget
+180/209  Huppert.QuotientEqualityExclusion
+181/209  Huppert.LinearBlockCases
+182/209  Huppert.MinimalDecomposition
+183/209  Huppert.MinimalLinearFixedPoints
+184/209  Huppert.QuotientDegreeOne
+185/209  Huppert.SemilinearLinearVerification
+186/209  Huppert.SemilinearAffineExtension
+187/209  Huppert.MinimalLemma
+188/209  Huppert.LinearSocleFactor
+189/209  Huppert.NormalizerPrimeGraph
+190/209  Huppert.PartitionBoundaryPrimes
+191/209  Huppert.SemilinearOddAffine
+192/209  Huppert.SemidirectPartitionLift
+193/209  Huppert.SocleFactorSupport
+194/209  Huppert.WeightedFromPartition
+195/209  Huppert.SemilinearOddTarget
+196/209  Huppert.SocleLinearAssembly
+197/209  Huppert.PartitionBoundaryCoset
+198/209  Huppert.PartitionFromSemidirect
+199/209  Huppert.SemilinearLinear
+200/209  Huppert.PartitionBoundary
+201/209  Huppert.PartitionFromLinear
+202/209  Huppert.SecondBoundFromPartition
+203/209  Huppert.MainTheoremsFromLinear
+204/209  Huppert.SecondBoundFromSemidirect
+205/209  Huppert.LinearLiteratureEndpoint
+206/209  Huppert.ClosedMainTheorems
+207/209  Huppert.Manuscript
+208/209  Huppert
+ALL_LOCAL_AXIOMS_PASS: 2023 declarations, 1635 theorem constants; only propext, Classical.choice, Quot.sound. Literature parameters remain explicit in theorem types.
+209/209  Audit
+All local proofs verified.

@@ -1,0 +1,4 @@
+'Huppert.Paper.proposition_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Paper.proposition_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Paper.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Huppert.Paper.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
