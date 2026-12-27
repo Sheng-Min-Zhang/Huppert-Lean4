@@ -1,5 +1,7 @@
 # On Huppert’s ρ–σ problem for conjugacy class sizes of solvable groups
 
+[Read the paper (PDF)](Huppert-conjugacy-class-sizes.pdf) by Quanfu Yan and Shengmin Zhang
+
 This repository contains the Lean 4 proofs of the two main theorems, two propositions, six lemmas and one corollary of the paper. The main results take four published results as explicit hypotheses. [Literature hypotheses](REFERENCES.md) gives their statements, sources and Lean definitions.
 
 For a finite group G, let ρ(G) be the number of primes dividing the size of at least one conjugacy class of G. Let σ(G) be the greatest number of distinct prime divisors of a single class size. For nonabelian solvable G, Theorem 1.1 gives
